@@ -39,6 +39,154 @@
   "trades": [
     {
       "memberId": "M001243",
+      "assetRaw": "PENNSYLVANIA ST GO",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-16",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
+      "assetRaw": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-10",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
+      "assetRaw": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
+      "assetRaw": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-05",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
+      "assetRaw": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-04",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
+      "assetRaw": "ALVIN TEX INDPT SCH DIST GO",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "note": "full sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
+      "assetRaw": "CORPUS CHRISTI TEX UTIL SYS REV",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "note": "full sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
+      "assetRaw": "NORTHAMPTON CNTY PA GEN PURP A REV",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "note": "full sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
+      "assetRaw": "SPRINGFIELD TWP SCH DIST PA GO",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 500001,
+        "hi": 1000000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+      "late": false,
+      "note": "full sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001243",
       "assetRaw": "GS Managed Structured Note Strategy MSCI EAFE Linked Note",
       "security": null,
       "side": "buy",
@@ -8726,6 +8874,42 @@
     {
       "date": "2026-10-20",
       "value": 375000.5
+    },
+    {
+      "date": "2026-11-02",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-02",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-02",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-02",
+      "value": 750000.5
+    },
+    {
+      "date": "2026-11-04",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-05",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-11-10",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-16",
+      "value": 175000.5
     }
   ],
   "measured": {
@@ -8734,7 +8918,7 @@
     "method": "midpoint",
     "benchmark": "SPY",
     "window": "disclosed buys 2025-02-25 to 2025-11-28, since-trade, midpoint-weighted",
-    "asOf": "2026-12-02",
-    "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 275 unpriceable position(s) excluded (options or no resolvable price)."
+    "asOf": "2026-12-03",
+    "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 280 unpriceable position(s) excluded (options or no resolvable price)."
   }
 }
