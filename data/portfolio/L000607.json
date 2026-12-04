@@ -12,6 +12,22 @@
   "trades": [
     {
       "memberId": "L000607",
+      "assetRaw": "Federal Home Loan Bank bonds [GS]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-30",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "L000607",
       "assetRaw": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
       "security": null,
       "side": "sell",
@@ -31,6 +47,10 @@
   "series": [
     {
       "date": "2026-07-21",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-30",
       "value": 32500.5
     }
   ],

@@ -47,6 +47,23 @@
         "lo": 1001,
         "hi": 15000
       },
+      "transactionDate": "2026-11-05",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001222",
+      "assetRaw": "AIX Ventures Fund II, LP (GLAS Funds, LP) [HN]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
       "transactionDate": "2026-10-01",
       "filedDate": "2026-10-27",
       "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035715.pdf",
@@ -1136,6 +1153,10 @@
     },
     {
       "date": "2026-10-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-05",
       "value": 8000.5
     }
   ],

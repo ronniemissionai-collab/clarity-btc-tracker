@@ -639,6 +639,29 @@
     {
       "memberId": "D000624",
       "security": {
+        "ticker": "KO",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "status": "sold",
+      "asOf": "2026-11-23",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "D000624",
+      "security": {
         "ticker": "M",
         "kind": "other"
       },
@@ -1092,6 +1115,22 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "D000624",
+      "assetRaw": "Coca-Cola Company (KO) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-23",
+      "filedDate": "2026-12-02",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+      "late": false,
+      "provenance": "official"
+    },
     {
       "memberId": "D000624",
       "assetRaw": "FHLMC 30 YR GOLD RQ0128 [GS]",
@@ -4629,6 +4668,10 @@
     },
     {
       "date": "2026-07-14",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-23",
       "value": 32500.5
     }
   ],

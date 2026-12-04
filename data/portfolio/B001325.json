@@ -87,6 +87,86 @@
   "trades": [
     {
       "memberId": "B001325",
+      "assetRaw": "OAKTREE STRATEGIC CREDIT FUND CLASS S [OT]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-10-29",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "B001325",
+      "assetRaw": "Apollo Debt Solutions BDC Class S [OT]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-10-28",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "B001325",
+      "assetRaw": "JP Morgan Chase Finance [CS]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 500001,
+        "hi": 1000000
+      },
+      "transactionDate": "2026-10-23",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "B001325",
+      "assetRaw": "SL Partners VII (ICapital) Fund [HN]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-10-22",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "B001325",
+      "assetRaw": "KKR Real Estate Select Trust Class U [PS]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-10-21",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "B001325",
       "assetRaw": "Oaktree Strategic Credit Fund Class S [OT]",
       "security": null,
       "side": "buy",
@@ -5573,6 +5653,26 @@
     },
     {
       "date": "2026-09-30",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-10-21",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-10-22",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-10-23",
+      "value": 750000.5
+    },
+    {
+      "date": "2026-10-28",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-10-29",
       "value": 8000.5
     }
   ],

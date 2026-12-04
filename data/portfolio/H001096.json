@@ -303,6 +303,29 @@
     {
       "memberId": "H001096",
       "security": {
+        "ticker": "CVS",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "status": "sold",
+      "asOf": "2026-11-09",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "H001096",
+      "security": {
         "ticker": "CVX",
         "kind": "other"
       },
@@ -525,6 +548,28 @@
     {
       "memberId": "H001096",
       "security": {
+        "ticker": "LLY",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-17",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "H001096",
+      "security": {
         "ticker": "LOW",
         "kind": "other"
       },
@@ -621,14 +666,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-09-16",
+      "status": "sold",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
         }
       ]
     },
@@ -798,17 +847,21 @@
       },
       "owner": "spouse",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 17003,
+        "hi": 80000
       },
       "status": "holds",
-      "asOf": "2026-04-29",
+      "asOf": "2026-11-09",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
         }
       ]
     },
@@ -1063,19 +1116,23 @@
       "owner": "spouse",
       "range": {
         "lo": 0,
-        "hi": 13999
+        "hi": 12998
       },
       "status": "holds",
-      "asOf": "2026-10-14",
+      "asOf": "2026-11-24",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
         }
       ],
-      "note": "partial sale 2026-10-14"
+      "note": "partial sale 2026-10-14; partial sale 2026-11-24"
     },
     {
       "memberId": "H001096",
@@ -1176,19 +1233,23 @@
       "owner": "spouse",
       "range": {
         "lo": 0,
-        "hi": 13999
+        "hi": 12998
       },
       "status": "holds",
-      "asOf": "2026-10-14",
+      "asOf": "2026-11-24",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
         }
       ],
-      "note": "partial sale 2026-10-14"
+      "note": "partial sale 2026-10-14; partial sale 2026-11-24"
     },
     {
       "memberId": "H001096",
@@ -1306,6 +1367,170 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "H001096",
+      "assetRaw": "Cisco Systems, Inc. - Common Stock (CSCO) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-24",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "LyondellBasell Industries NV Ordinary Shares Class A (LYB) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-24",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "Target Corporation Common Stock (TGT) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-24",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "Union Pacific Corporation Common Stock (UNP) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-24",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "Eli Lilly and Company Common Stock (LLY) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "Marvell Technology, Inc. - Common Stock (MRVL) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "CVS Health Corporation Common Stock (CVS) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "CVS Health Corporation Common Stock (CVS) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "Pepsico, Inc. (PEP) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "H001096",
+      "assetRaw": "Pepsico, Inc. (PEP) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+      "late": false,
+      "provenance": "official"
+    },
     {
       "memberId": "H001096",
       "assetRaw": "Flex Ltd. - Ordinary Shares (FLEX) [ST]",
@@ -4523,6 +4748,46 @@
     },
     {
       "date": "2026-10-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-24",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-24",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-24",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-24",
       "value": 8000.5
     }
   ],
