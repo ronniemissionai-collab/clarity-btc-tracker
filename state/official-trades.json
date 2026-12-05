@@ -95551,5 +95551,37 @@
     "filedDate": "2026-12-03",
     "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
     "late": false
+  },
+  {
+    "memberId": "S001232",
+    "assetRaw": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC",
+    "security": null,
+    "side": "sell",
+    "owner": "self",
+    "range": {
+      "lo": 1001,
+      "hi": 15000
+    },
+    "transactionDate": "2026-10-20",
+    "filedDate": "2026-12-04",
+    "docUrl": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+    "late": false,
+    "note": "full sale; Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
+  },
+  {
+    "memberId": "S001232",
+    "assetRaw": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical",
+    "security": null,
+    "side": "buy",
+    "owner": "self",
+    "range": {
+      "lo": 1001,
+      "hi": 15000
+    },
+    "transactionDate": "2026-06-30",
+    "filedDate": "2026-12-04",
+    "docUrl": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+    "late": true,
+    "note": "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
   }
 ]
