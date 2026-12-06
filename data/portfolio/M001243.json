@@ -51,7 +51,7 @@
       "filedDate": "2026-12-02",
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -67,7 +67,7 @@
       "filedDate": "2026-12-02",
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -83,7 +83,7 @@
       "filedDate": "2026-12-02",
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -99,7 +99,7 @@
       "filedDate": "2026-12-02",
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -115,7 +115,7 @@
       "filedDate": "2026-12-02",
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -132,7 +132,7 @@
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
       "note": "full sale",
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -149,7 +149,7 @@
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
       "note": "full sale",
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -166,7 +166,7 @@
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
       "note": "full sale",
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -183,7 +183,7 @@
       "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
       "late": false,
       "note": "full sale",
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "M001243",
@@ -848,13 +848,13 @@
     },
     {
       "memberId": "M001243",
-      "assetRaw": "PENNSYLVANIA ST GO\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5% Matures: 2034-04-01",
+      "assetRaw": "PENNSYLVANIA ST GO\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5% Matures: 2033-08-15",
       "security": null,
       "side": "sell",
       "owner": "spouse",
       "range": {
-        "lo": 15001,
-        "hi": 50000
+        "lo": 50001,
+        "hi": 100000
       },
       "transactionDate": "2026-07-31",
       "filedDate": "2026-08-27",
@@ -864,7 +864,7 @@
     },
     {
       "memberId": "M001243",
-      "assetRaw": "PENNSYLVANIA ST GO\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5% Matures: 2035-04-01",
+      "assetRaw": "PENNSYLVANIA ST GO\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5% Matures: 2035-08-15",
       "security": null,
       "side": "sell",
       "owner": "spouse",
@@ -1135,7 +1135,7 @@
     },
     {
       "memberId": "M001243",
-      "assetRaw": "PENNSYLVANIA ST GO\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5% Matures: 2034-04-01",
+      "assetRaw": "PENNSYLVANIA ST GO\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5% Matures: 2033-08-15",
       "security": null,
       "side": "sell",
       "owner": "spouse",
@@ -1151,7 +1151,7 @@
     },
     {
       "memberId": "M001243",
-      "assetRaw": "PENNSYLVANIA ST GO\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5% Matures: 2035-04-01",
+      "assetRaw": "PENNSYLVANIA ST GO\n                                        \n                                        \n                                        \n                                            Rate/Coupon: 5% Matures: 2035-08-15",
       "security": null,
       "side": "sell",
       "owner": "spouse",
@@ -8725,7 +8725,7 @@
     },
     {
       "date": "2026-07-31",
-      "value": 32500.5
+      "value": 75000.5
     },
     {
       "date": "2026-07-31",
@@ -8913,12 +8913,12 @@
     }
   ],
   "measured": {
-    "return": -30.4,
-    "excess": -53.8,
+    "return": -43.3,
+    "excess": -66.6,
     "method": "midpoint",
     "benchmark": "SPY",
     "window": "disclosed buys 2025-02-25 to 2025-11-28, since-trade, midpoint-weighted",
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 280 unpriceable position(s) excluded (options or no resolvable price)."
   }
 }

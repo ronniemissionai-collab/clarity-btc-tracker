@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T18:17:16.110Z",
+  "generatedAt": "2026-12-06T18:04:06.295Z",
   "asOf": {
-    "bill": "2026-12-05",
-    "members": "2026-12-05",
-    "holdings": "2026-12-05",
-    "trades": "2026-12-05",
-    "traders": "2026-12-05",
-    "news": "2026-12-05"
+    "bill": "2026-12-06",
+    "members": "2026-12-06",
+    "holdings": "2026-12-06",
+    "trades": "2026-12-06",
+    "traders": "2026-12-06",
+    "news": "2026-12-06"
   },
   "run": {
     "ok": true,
@@ -16,23 +16,23 @@
       "houseOcrFlagged": 0,
       "houseUnmatchedFilings": 0,
       "houseIssues": 0,
-      "senateNewFilings": 1,
-      "senateTrades": 2,
+      "senateNewFilings": 0,
+      "senateTrades": 0,
       "senateAnnualHoldings": 0,
       "senatePaperStubs": 0,
       "senateSkipped": 0,
       "officialTradeLedger": 6237,
       "annualBaselineRows": 12,
-      "kadoaNormalized": 49084,
+      "kadoaNormalized": 49191,
       "kadoaSkippedRows": 5301,
       "kadoaUnmatchedFilers": 2,
-      "tradesMerged": 49295,
-      "tradesProvenanceOfficial": 211,
-      "tradesProvenanceBoth": 6026,
-      "tradesProvenanceKadoa": 43058,
+      "tradesMerged": 49298,
+      "tradesProvenanceOfficial": 107,
+      "tradesProvenanceBoth": 6130,
+      "tradesProvenanceKadoa": 43061,
       "tradesBackfilled": 38727,
-      "tradesMissedByOfficial": 4331,
-      "tradeConflicts": 259,
+      "tradesMissedByOfficial": 4334,
+      "tradeConflicts": 235,
       "holdingsDerived": 80,
       "holdingRejects": 0,
       "holdingsChanged": 0,
@@ -48,7 +48,7 @@
       "unpriceableBuys": 2664,
       "portfolioFiles": 241,
       "portfolioPositions": 2495,
-      "portfolioRejects": 43637,
+      "portfolioRejects": 43640,
       "commonSecurities": 195,
       "slimmedTrades": 299,
       "tier1Holders": 10,
@@ -57,7 +57,7 @@
     },
     "errors": [],
     "warnings": [
-      "kadoa cross-check: 4331 row(s) inside the official coverage window were only found via kadoa - investigate the official ingest"
+      "kadoa cross-check: 4334 row(s) inside the official coverage window were only found via kadoa - investigate the official ingest"
     ]
   }
 }

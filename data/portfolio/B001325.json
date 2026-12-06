@@ -99,7 +99,7 @@
       "filedDate": "2026-12-03",
       "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "B001325",
@@ -115,7 +115,41 @@
       "filedDate": "2026-12-03",
       "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
+    },
+    {
+      "memberId": "B001325",
+      "assetRaw": "BARCLAYS BANK PLC",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1000001,
+        "hi": 5000000
+      },
+      "transactionDate": "2026-10-26",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "late": false,
+      "note": "Structured investment based on SPX.",
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "B001325",
+      "assetRaw": "Morgan Stanley Finance",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1000001,
+        "hi": 5000000
+      },
+      "transactionDate": "2026-10-26",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "late": false,
+      "note": "Structured Product based on MDY.",
+      "provenance": "kadoa"
     },
     {
       "memberId": "B001325",
@@ -131,7 +165,24 @@
       "filedDate": "2026-12-03",
       "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
+    },
+    {
+      "memberId": "B001325",
+      "assetRaw": "Morgan Stanley Finance",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1000001,
+        "hi": 5000000
+      },
+      "transactionDate": "2026-10-23",
+      "filedDate": "2026-12-03",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+      "late": false,
+      "note": "Structured investment product based on SX5E, NKY, UKX, SMI, AS51 indices. Professionally managed account.",
+      "provenance": "kadoa"
     },
     {
       "memberId": "B001325",
@@ -147,7 +198,7 @@
       "filedDate": "2026-12-03",
       "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "B001325",
@@ -163,7 +214,7 @@
       "filedDate": "2026-12-03",
       "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
       "late": false,
-      "provenance": "official"
+      "provenance": "both"
     },
     {
       "memberId": "B001325",
@@ -5666,6 +5717,18 @@
     {
       "date": "2026-10-23",
       "value": 750000.5
+    },
+    {
+      "date": "2026-10-23",
+      "value": 3000000.5
+    },
+    {
+      "date": "2026-10-26",
+      "value": 3000000.5
+    },
+    {
+      "date": "2026-10-26",
+      "value": 3000000.5
     },
     {
       "date": "2026-10-28",
