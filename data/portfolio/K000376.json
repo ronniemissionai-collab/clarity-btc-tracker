@@ -104,6 +104,29 @@
     {
       "memberId": "K000376",
       "security": {
+        "ticker": "MCD",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "sold",
+      "asOf": "2026-11-12",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "K000376",
+      "security": {
         "ticker": "PEP",
         "kind": "other"
       },
@@ -126,6 +149,38 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "K000376",
+      "assetRaw": "Massachusetts St Ser Go 5% due 12/1/33 [GS]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-11-18",
+      "filedDate": "2026-12-04",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "K000376",
+      "assetRaw": "McDonald's Corporation Common Stock (MCD) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-04",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+      "late": false,
+      "provenance": "official"
+    },
     {
       "memberId": "K000376",
       "assetRaw": "Fairfax Cnty VA Ser A Go [GS]",
@@ -1716,6 +1771,14 @@
     },
     {
       "date": "2026-10-15",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-18",
       "value": 75000.5
     }
   ],

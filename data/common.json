@@ -8487,6 +8487,20 @@
         "status": "sold"
       },
       {
+        "memberId": "K000376",
+        "name": "Mike Kelly",
+        "party": "R",
+        "chamber": "house",
+        "state": "PA",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      },
+      {
         "memberId": "M001218",
         "name": "Richard McCormick",
         "party": "R",
@@ -8889,8 +8903,27 @@
       "D": 1,
       "I": 0
     },
-    "latestBuyDate": "2026-10-23",
+    "latestBuyDate": "2026-11-16",
     "owners": [
+      {
+        "memberId": "D000399",
+        "name": "Lloyd Doggett",
+        "party": "D",
+        "chamber": "house",
+        "state": "TX",
+        "active": true,
+        "buyDates": [
+          "2026-11-16",
+          "2026-08-17",
+          "2026-05-15",
+          "2026-02-17"
+        ],
+        "latestRange": {
+          "lo": 4004,
+          "hi": 60000
+        },
+        "status": "holds"
+      },
       {
         "memberId": "S000168",
         "name": "Maria Elvira Salazar",
@@ -8904,24 +8937,6 @@
         "latestRange": {
           "lo": 1001,
           "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "D000399",
-        "name": "Lloyd Doggett",
-        "party": "D",
-        "chamber": "house",
-        "state": "TX",
-        "active": true,
-        "buyDates": [
-          "2026-08-17",
-          "2026-05-15",
-          "2026-02-17"
-        ],
-        "latestRange": {
-          "lo": 3003,
-          "hi": 45000
         },
         "status": "holds"
       },
