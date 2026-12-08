@@ -103,6 +103,28 @@
     {
       "memberId": "M001205",
       "security": {
+        "ticker": "SPGI",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "status": "holds",
+      "asOf": "2026-11-02",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "M001205",
+      "security": {
         "ticker": "TGT",
         "kind": "other"
       },
@@ -148,6 +170,56 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "M001205",
+      "assetRaw": "Chevron Corporation Common Stock (CVX) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-12-07",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001205",
+      "assetRaw": "EOG Resources, Inc. Common Stock (EOG) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-12-07",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001205",
+      "assetRaw": "S&P Global Inc. Common Stock (SPGI) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-12-07",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+      "late": false,
+      "provenance": "official"
+    },
     {
       "memberId": "M001205",
       "assetRaw": "Honeywell Aerospace Inc. - Common Stock",
@@ -2625,6 +2697,18 @@
     {
       "date": "2026-09-29",
       "value": 8000.5
+    },
+    {
+      "date": "2026-11-02",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-02",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-02",
+      "value": 32500.5
     }
   ],
   "measured": null

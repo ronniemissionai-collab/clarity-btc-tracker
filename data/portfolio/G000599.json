@@ -101,6 +101,29 @@
     {
       "memberId": "G000599",
       "security": {
+        "ticker": "TBLA",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "sold",
+      "asOf": "2026-11-16",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "G000599",
+      "security": {
         "ticker": "TSLA",
         "kind": "treasury"
       },
@@ -130,6 +153,22 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "G000599",
+      "assetRaw": "Taboola.com Ltd. - Ordinary Shares (TBLA) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-16",
+      "filedDate": "2026-12-07",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+      "late": false,
+      "provenance": "official"
+    },
     {
       "memberId": "G000599",
       "assetRaw": "S&P Global Inc. Common Stock",
@@ -24319,6 +24358,10 @@
     {
       "date": "2025-02-11",
       "value": 32500.5
+    },
+    {
+      "date": "2026-11-16",
+      "value": 8000.5
     }
   ],
   "measured": null
