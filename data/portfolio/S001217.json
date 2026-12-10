@@ -12,6 +12,120 @@
   "trades": [
     {
       "memberId": "S001217",
+      "assetRaw": "King County Washington Sewer Revenue Bond",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-13",
+      "filedDate": "2026-12-09",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "late": false,
+      "note": "full sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "S001217",
+      "assetRaw": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-09",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "S001217",
+      "assetRaw": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 500001,
+        "hi": 1000000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-09",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "S001217",
+      "assetRaw": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-09",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "S001217",
+      "assetRaw": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-09",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "S001217",
+      "assetRaw": "Charleston SC Waterworks & Sewer Revenue Bond",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-10",
+      "filedDate": "2026-12-09",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "S001217",
+      "assetRaw": "Texas Water Dev Brd Revenue Bond",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-10",
+      "filedDate": "2026-12-09",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+      "late": false,
+      "note": "full sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "S001217",
       "assetRaw": "Atlanta GA Airport Revenue Bond",
       "security": null,
       "side": "buy",
@@ -7169,6 +7283,34 @@
     {
       "date": "2026-07-13",
       "value": 750000.5
+    },
+    {
+      "date": "2026-11-10",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-11-10",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 750000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-11-13",
+      "value": 375000.5
     }
   ],
   "measured": null

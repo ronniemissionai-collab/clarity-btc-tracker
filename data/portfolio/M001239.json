@@ -61,6 +61,50 @@
     {
       "memberId": "M001239",
       "security": {
+        "ticker": "AMZN",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "M001239",
+      "security": {
+        "ticker": "AVGO",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-12",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "M001239",
+      "security": {
         "ticker": "BLK",
         "kind": "other"
       },
@@ -111,11 +155,11 @@
       },
       "owner": "spouse",
       "range": {
-        "lo": 1001,
-        "hi": 28999
+        "lo": 2002,
+        "hi": 43999
       },
       "status": "holds",
-      "asOf": "2026-04-15",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -126,6 +170,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034521.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
         }
       ],
       "note": "partial sale 2026-01-30"
@@ -138,17 +186,21 @@
       },
       "owner": "spouse",
       "range": {
-        "lo": 3003,
-        "hi": 45000
+        "lo": 4004,
+        "hi": 60000
       },
       "status": "holds",
-      "asOf": "2026-10-01",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
         }
       ]
     },
@@ -160,11 +212,11 @@
       },
       "owner": "spouse",
       "range": {
-        "lo": 3003,
-        "hi": 45000
+        "lo": 0,
+        "hi": 43999
       },
       "status": "holds",
-      "asOf": "2026-08-18",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -179,8 +231,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035367.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-12"
     },
     {
       "memberId": "M001239",
@@ -229,6 +286,87 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "M001239",
+      "assetRaw": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-08",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001239",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-08",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001239",
+      "assetRaw": "Broadcom Inc. - Common Stock (AVGO) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-08",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001239",
+      "assetRaw": "Micron Technology, Inc. - Common Stock (MU) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-08",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001239",
+      "assetRaw": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-08",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
     {
       "memberId": "M001239",
       "assetRaw": "Western Digital Corporation - Common Stock (WDC) [ST]",
@@ -780,6 +918,26 @@
     },
     {
       "date": "2026-10-15",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
       "value": 8000.5
     }
   ],
