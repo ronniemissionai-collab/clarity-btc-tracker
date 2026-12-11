@@ -12,6 +12,606 @@
   "trades": [
     {
       "memberId": "H001086",
+      "assetRaw": "FRISCO TX GO BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "METROPOLITAN ATLANTA RAP SR A RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-30",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "NORTH TX MUN WTR DIST RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-30",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "SAN ANTONIO TX WTR RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-30",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "ANNE ARUNDEL CNTY MD BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-29",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "BLACK BELT ENERGY GAS DI SR O RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-29",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "SPRING TX INDPT SCH PERMA BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-29",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "WASHINGTON ST VAR PURP SR A BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-29",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "SAN ANTONIO TX WTR SR B RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-28",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "ST OF TX BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-28",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "ST OF TX SR A BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-28",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "WASHINGTON ST VAR PURP SR A BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-28",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "CITY & CNTY OF DENVER CO RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-10-27",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "FRISCO TX INDPT SCH T FO BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-27",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "HAWAII ST AIRPORTS SYS SR A RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-27",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "KENTUCKY INC KY PUB ENER RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-27",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "KENTUCKY ST PPTY & BLDGS RV BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-27",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "KENTUCKY ST PPTY & BLDGS RV BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-27",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "TEXAS ST RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-27",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "TEXAS ST RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-27",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "MARICOPA CNTY AZ INDL SR A RV BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-26",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "ST OF TX BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-26",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "ST OF TX BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-26",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "CITY & CNTY OF DENVER CO RV BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-10-23",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "CITY & CNTY OF DENVER CO RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-23",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "KENTUCKY INC KY PUB ENER RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-23",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "ORANGE CNTY FL SCH BRD RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-23",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "WASHINGTON ST VAR PURP SR E BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-23",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "CHICAGO IL METRO WATER R SR C BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-22",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "PENNSYLVANIA ST TPX COMM SR B RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-22",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "VIRGINIA ST PUB BLDG AUT SR A RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-22",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "FORT BEND TX ISD SCH BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-21",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "ENERGY NORTHWEST WA ELEC SR A RV SE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-10-20",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "HARRIS CNTY TX CULTURAL SR A RV BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-20",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "METRO WA AIRPORTS AUTH A RV BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-20",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "NEW YORK ST DORM AUTH ST RV BE/R",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-20",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "NEW YORK ST DORM AUTH ST RV BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-20",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "ATLANTA GA ARPT RV BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-19",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "MARICOPA CNTY AZ INDL SR A RV BE/R/",
+      "security": null,
+      "side": "sell",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-10-19",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "NEW YORK NY BE/R/",
+      "security": null,
+      "side": "buy",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-10-09",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+      "late": false,
+      "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
       "assetRaw": "New York NY BE/R/",
       "security": null,
       "side": "buy",
@@ -1825,9 +2425,29 @@
       "late": false,
       "note": "Previously - Diana Lynn Harshbarger Revocable Trust",
       "provenance": "kadoa"
+    },
+    {
+      "memberId": "H001086",
+      "assetRaw": "E mpl Mag Corp C mm Stock",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2020-02-05",
+      "filedDate": "2026-11-23",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+      "late": true,
+      "provenance": "kadoa"
     }
   ],
   "series": [
+    {
+      "date": "2020-02-05",
+      "value": 32500.5
+    },
     {
       "date": "2023-02-22",
       "value": 32500.5
@@ -2310,6 +2930,166 @@
     },
     {
       "date": "2026-10-09",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-09",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-19",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-19",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-10-20",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-10-20",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-20",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-20",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-20",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-21",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-22",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-22",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-22",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-10-23",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-10-23",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-23",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-23",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-10-23",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-26",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-26",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-26",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-10-27",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-10-27",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-10-27",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-27",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-27",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-27",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-27",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-27",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-28",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-28",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-28",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-28",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-29",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-10-29",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-10-29",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-29",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-30",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-10-30",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-10-30",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-11-02",
       "value": 32500.5
     }
   ],
