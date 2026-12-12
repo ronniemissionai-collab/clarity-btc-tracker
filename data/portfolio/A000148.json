@@ -17,6 +17,23 @@
       "side": "sell",
       "owner": "spouse",
       "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-10",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "official"
+    },
+    {
+      "memberId": "A000148",
+      "assetRaw": "State Street Corporation Common Stock (STT) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
         "lo": 15001,
         "hi": 50000
       },
@@ -199,6 +216,10 @@
     {
       "date": "2026-05-18",
       "value": 32500.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 75000.5
     }
   ],
   "measured": null

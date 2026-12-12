@@ -371,11 +371,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-01-29",
+      "asOf": "2026-12-09",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -386,6 +386,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033918.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
         }
       ]
     },
@@ -693,8 +697,8 @@
         "lo": 5005,
         "hi": 75000
       },
-      "status": "holds",
-      "asOf": "2026-11-03",
+      "status": "sold",
+      "asOf": "2026-12-09",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -717,6 +721,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
         }
       ]
     },
@@ -768,6 +776,38 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "T000490",
+      "assetRaw": "AT&T Inc. (T) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-09",
+      "filedDate": "2026-12-10",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "T000490",
+      "assetRaw": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-09",
+      "filedDate": "2026-12-10",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+      "late": false,
+      "provenance": "official"
+    },
     {
       "memberId": "T000490",
       "assetRaw": "Home Depot, Inc. (HD) [ST]",
@@ -5064,6 +5104,14 @@
     },
     {
       "date": "2026-11-24",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-09",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-09",
       "value": 8000.5
     }
   ],

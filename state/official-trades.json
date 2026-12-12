@@ -96162,5 +96162,51 @@
     "docUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
     "late": false,
     "note": "full sale"
+  },
+  {
+    "memberId": "A000148",
+    "assetRaw": "State Street Corporation Common Stock (STT) [ST]",
+    "security": null,
+    "side": "sell",
+    "owner": "spouse",
+    "range": {
+      "lo": 50001,
+      "hi": 100000
+    },
+    "transactionDate": "2026-11-17",
+    "filedDate": "2026-12-10",
+    "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+    "late": false,
+    "note": "partial sale"
+  },
+  {
+    "memberId": "T000490",
+    "assetRaw": "AT&T Inc. (T) [ST]",
+    "security": null,
+    "side": "sell",
+    "owner": "self",
+    "range": {
+      "lo": 1001,
+      "hi": 15000
+    },
+    "transactionDate": "2026-12-09",
+    "filedDate": "2026-12-10",
+    "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+    "late": false
+  },
+  {
+    "memberId": "T000490",
+    "assetRaw": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
+    "security": null,
+    "side": "buy",
+    "owner": "self",
+    "range": {
+      "lo": 1001,
+      "hi": 15000
+    },
+    "transactionDate": "2026-12-09",
+    "filedDate": "2026-12-10",
+    "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+    "late": false
   }
 ]
