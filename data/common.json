@@ -483,8 +483,8 @@
           "2025-04-04"
         ],
         "latestRange": {
-          "lo": 17003,
-          "hi": 80000
+          "lo": 2002,
+          "hi": 30000
         },
         "status": "holds"
       },
@@ -18484,65 +18484,6 @@
           "hi": 15000
         },
         "status": "sold"
-      }
-    ]
-  },
-  {
-    "security": {
-      "ticker": "THE",
-      "kind": "other"
-    },
-    "ownersCount": 2,
-    "partySplit": {
-      "R": 1,
-      "D": 1,
-      "I": 0
-    },
-    "latestBuyDate": "2026-10-07",
-    "owners": [
-      {
-        "memberId": "K000389",
-        "name": "Ro Khanna",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-10-07",
-          "2026-09-04",
-          "2026-08-03",
-          "2026-07-20",
-          "2026-07-20",
-          "2026-07-20",
-          "2026-07-07",
-          "2026-04-13",
-          "2026-04-13",
-          "2026-03-30"
-        ],
-        "latestRange": {
-          "lo": 3003,
-          "hi": 45000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "M001157",
-        "name": "Michael T. McCaul",
-        "party": "R",
-        "chamber": "house",
-        "state": "TX",
-        "active": true,
-        "buyDates": [
-          "2025-06-16",
-          "2025-05-19",
-          "2025-04-02",
-          "2025-03-04"
-        ],
-        "latestRange": {
-          "lo": 350004,
-          "hi": 850000
-        },
-        "status": "stale"
       }
     ]
   },

@@ -1141,8 +1141,8 @@
       "lo": 15001,
       "hi": 50000
     },
-    "status": "holds",
-    "asOf": "2026-09-11",
+    "status": "sold",
+    "asOf": "2026-11-09",
     "extraction": "pdf-text",
     "verification": "corroborated",
     "sources": [
@@ -1151,9 +1151,18 @@
         "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116376.pdf"
       },
       {
+        "kind": "filing",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf"
+      },
+      {
         "kind": "news",
-        "url": "https://trendspider.com/markets/symbols/TSLA/government-trades/",
-        "title": "TSLA (Tesla, Inc.) – Government Trades – TrendSpider"
+        "url": "https://www.capitoltrades.com/trades/20003803062",
+        "title": "Ro Khanna bought Tesla Inc (TSLA:US) on 2026-09-11"
+      },
+      {
+        "kind": "news",
+        "url": "https://www.capitoltrades.com/trades/20003803312",
+        "title": "Ro Khanna bought Tesla Inc (TSLA:US) on 2026-09-04"
       }
     ]
   },

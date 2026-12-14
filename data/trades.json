@@ -1,5 +1,24 @@
 [
   {
+    "memberId": "K000389",
+    "assetRaw": "TESLA INC CMN",
+    "security": {
+      "ticker": "TSLA",
+      "kind": "treasury"
+    },
+    "side": "sell",
+    "owner": "dependent",
+    "range": {
+      "lo": 15001,
+      "hi": 50000
+    },
+    "transactionDate": "2026-11-09",
+    "filedDate": "2026-12-10",
+    "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+    "late": false,
+    "provenance": "kadoa"
+  },
+  {
     "memberId": "C001123",
     "assetRaw": "Strategy Inc - Variable Rate Series A Perpetual Stretch Preferred Stock (STRC) [ST]",
     "security": {
