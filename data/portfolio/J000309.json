@@ -233,14 +233,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-02-11",
+      "status": "sold",
+      "asOf": "2026-11-30",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034113.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
         }
       ]
     },
@@ -278,14 +282,18 @@
         "lo": 50001,
         "hi": 100000
       },
-      "status": "holds",
-      "asOf": "2026-09-28",
+      "status": "sold",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035551.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
         }
       ]
     },
@@ -358,6 +366,28 @@
     {
       "memberId": "J000309",
       "security": {
+        "ticker": "ELF",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-30",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "J000309",
+      "security": {
         "ticker": "GEV",
         "kind": "other"
       },
@@ -388,14 +418,18 @@
         "lo": 15001,
         "hi": 50000
       },
-      "status": "holds",
-      "asOf": "2026-09-28",
+      "status": "sold",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035551.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
         }
       ]
     },
@@ -661,17 +695,38 @@
         "lo": 50001,
         "hi": 100000
       },
-      "status": "sold",
-      "asOf": "2026-02-05",
+      "status": "holds",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034113.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
         }
-      ],
-      "note": "sale reported by PTR with no annual baseline in our coverage"
+      ]
+    },
+    {
+      "memberId": "J000309",
+      "security": {
+        "ticker": "PANW",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "status": "holds",
+      "asOf": "2026-11-19",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+        }
+      ]
     },
     {
       "memberId": "J000309",
@@ -970,6 +1025,29 @@
     {
       "memberId": "J000309",
       "security": {
+        "ticker": "WMB",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "sold",
+      "asOf": "2026-11-30",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "J000309",
+      "security": {
         "ticker": "WMT",
         "kind": "other"
       },
@@ -995,6 +1073,135 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "J000309",
+      "assetRaw": "Citigroup, Inc. Common Stock (C) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-30",
+      "filedDate": "2026-12-14",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "J000309",
+      "assetRaw": "Williams Companies, Inc. (WMB) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-30",
+      "filedDate": "2026-12-14",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "J000309",
+      "assetRaw": "e.l.f. Beauty, Inc. Common Stock (ELF) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-30",
+      "filedDate": "2026-12-14",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "J000309",
+      "assetRaw": "Palo Alto Networks, Inc. (PANW) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "spouse",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-19",
+      "filedDate": "2026-12-14",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "J000309",
+      "assetRaw": "Datadog, Inc. - Class A Common Stock (DDOG) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-14",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "J000309",
+      "assetRaw": "Guardant Health, Inc. - Common Stock (GH) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-14",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "J000309",
+      "assetRaw": "Palo Alto Networks, Inc. (PANW) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "joint",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-14",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "J000309",
+      "assetRaw": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-02",
+      "filedDate": "2026-12-14",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
     {
       "memberId": "J000309",
       "assetRaw": "Datadog, Inc. - Class A Common Stock (DDOG) [ST]",
@@ -5083,6 +5290,38 @@
     },
     {
       "date": "2026-10-22",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-02",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-11-19",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-30",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-30",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-30",
       "value": 8000.5
     }
   ],

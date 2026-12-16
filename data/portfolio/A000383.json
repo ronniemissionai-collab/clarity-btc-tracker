@@ -7257,6 +7257,22 @@
   "trades": [
     {
       "memberId": "A000383",
+      "assetRaw": "Florida State Transportation Revenue Bond",
+      "security": null,
+      "side": "buy",
+      "owner": "joint",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-25",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "A000383",
       "assetRaw": "Alabama Toll Rd Brdg & Tunl Auth Revenue Bond",
       "security": null,
       "side": "buy",
@@ -22038,6 +22054,10 @@
     {
       "date": "2026-10-30",
       "value": 8000.5
+    },
+    {
+      "date": "2026-11-25",
+      "value": 32500.5
     }
   ],
   "measured": null
