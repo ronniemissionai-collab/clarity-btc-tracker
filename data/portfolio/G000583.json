@@ -273,14 +273,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-04-06",
+      "status": "sold",
+      "asOf": "2026-11-03",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034585.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf"
         }
       ]
     },
@@ -1022,17 +1026,17 @@
       },
       "owner": "joint",
       "range": {
-        "lo": 500001,
-        "hi": 1000000
+        "lo": 15001,
+        "hi": 50000
       },
       "status": "sold",
-      "asOf": "2026-08-14",
+      "asOf": "2026-11-11",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf"
         }
       ],
       "note": "sale reported by PTR with no annual baseline in our coverage"
@@ -1622,13 +1626,13 @@
         "hi": 15000
       },
       "status": "sold",
-      "asOf": "2025-12-08",
+      "asOf": "2026-11-23",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033756.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf"
         }
       ],
       "note": "sale reported by PTR with no annual baseline in our coverage"
@@ -1702,6 +1706,182 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "G000583",
+      "assetRaw": "Utz Brands Inc Class A Common Stock (UTZ) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [OP]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [OP]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [OP]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [OP]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 500001,
+        "hi": 1000000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [OP]",
+      "security": null,
+      "side": "buy",
+      "owner": "joint",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [OP]",
+      "security": null,
+      "side": "buy",
+      "owner": "joint",
+      "range": {
+        "lo": 100001,
+        "hi": 250000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [OP]",
+      "security": null,
+      "side": "buy",
+      "owner": "joint",
+      "range": {
+        "lo": 500001,
+        "hi": 1000000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "joint",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-11",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "G000583",
+      "assetRaw": "CBIZ, Inc. Common Stock (CBZ) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "joint",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-03",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+      "late": false,
+      "provenance": "both"
+    },
     {
       "memberId": "G000583",
       "assetRaw": "Applied Materials, Inc. - Common Stock (AMAT) [ST]",
@@ -71777,15 +71957,59 @@
     {
       "date": "2026-10-26",
       "value": 8000.5
+    },
+    {
+      "date": "2026-11-03",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 750000.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 175000.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 750000.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-11-11",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-23",
+      "value": 8000.5
     }
   ],
   "measured": {
-    "return": 85.3,
-    "excess": -0.4,
+    "return": 84.5,
+    "excess": -0.5,
     "method": "midpoint",
     "benchmark": "SPY",
-    "window": "disclosed buys 2017-01-03 to 2026-10-26, since-trade, midpoint-weighted",
+    "window": "disclosed buys 2017-01-03 to 2026-11-11, since-trade, midpoint-weighted",
     "asOf": "2026-12-16",
-    "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 149 unpriceable position(s) excluded (options or no resolvable price)."
+    "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 152 unpriceable position(s) excluded (options or no resolvable price)."
   }
 }

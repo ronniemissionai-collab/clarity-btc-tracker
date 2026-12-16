@@ -265,28 +265,19 @@
       "lo": 1001,
       "hi": 15000
     },
-    "status": "sold",
-    "asOf": "2026-08-18",
+    "status": "holds",
+    "asOf": "2026-11-20",
     "extraction": "pdf-text",
     "verification": "corroborated",
     "sources": [
       {
         "kind": "filing",
-        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
-      },
-      {
-        "kind": "filing",
-        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
       },
       {
         "kind": "news",
-        "url": "https://poliwealth.com/receipts/quiver_d7dd2ca4d3b4c239",
-        "title": "COIN · Cisneros congressional trade receipt | PoliWealth"
-      },
-      {
-        "kind": "news",
-        "url": "https://www.marketbeat.com/instant-alerts/congress-rep-gilbert-ray-cisneros-jr-sells-coinbase-global-inc-nasdaq-coin-shares-2026-09-12/",
-        "title": "Rep. Gilbert Ray Cisneros, Jr. Sells Coinbase Global, Inc. (NASDAQ:COIN) Shares"
+        "url": "https://www.quiverquant.com/news/Lobbying+Update%3A+%24180%2C000+of+COINBASE+INC.+lobbying+was+just+disclosed",
+        "title": "Lobbying Update: $180,000 of COINBASE INC. lobbying was just disclosed | Quiver Quantitative"
       }
     ]
   },
@@ -398,11 +389,11 @@
     },
     "owner": "self",
     "range": {
-      "lo": 0,
-      "hi": 73998
+      "lo": 1001,
+      "hi": 88998
     },
     "status": "holds",
-    "asOf": "2026-08-18",
+    "asOf": "2026-11-20",
     "extraction": "pdf-text",
     "verification": "conflict",
     "sources": [
@@ -439,9 +430,13 @@
         "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
       },
       {
+        "kind": "filing",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+      },
+      {
         "kind": "news",
-        "url": "https://www.marketbeat.com/instant-alerts/congress-tesla-nasdaq-tsla-stock-sold-off-rep-gilbert-ray-cisneros-jr-2026-09-12/",
-        "title": "Tesla (NASDAQ:TSLA) Stock Sold Off Rep. Gilbert Ray Cisneros, Jr."
+        "url": "https://quantellect.ai/us/news/nasdaq/tsla/gilbert-cisneros-sold-tsla-stock-mar-2026-9a1f296a55f8",
+        "title": "Gilbert Cisneros Sold TSLA, Apr 2026"
       }
     ],
     "note": "partial sale 2026-03-13; partial sale 2026-08-18"
@@ -2002,10 +1997,10 @@
       "lo": 100002,
       "hi": 200000
     },
-    "status": "holds",
-    "asOf": "2026-06-15",
+    "status": "sold",
+    "asOf": "2026-11-17",
     "extraction": "pdf-text",
-    "verification": "unverified",
+    "verification": "corroborated",
     "sources": [
       {
         "kind": "filing",
@@ -2014,6 +2009,20 @@
       {
         "kind": "filing",
         "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20022577.pdf"
+      },
+      {
+        "kind": "filing",
+        "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf"
+      },
+      {
+        "kind": "news",
+        "url": "https://www.investing.com/news/company-news/space-exploration-technologies-stock-sale-by-william-timmons-93CH-5090636",
+        "title": "Space Exploration Technologies stock sale by William Timmons By Investing.com"
+      },
+      {
+        "kind": "news",
+        "url": "https://www.capitoltrades.com/trades/20003805107",
+        "title": "William Timmons sold SPACE EXPLORATION TECHS CORP (SPCX:US) on 2026-11-17"
       }
     ]
   },

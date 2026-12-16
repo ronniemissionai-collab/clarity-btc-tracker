@@ -20,8 +20,8 @@
         "lo": 100002,
         "hi": 200000
       },
-      "status": "holds",
-      "asOf": "2026-06-15",
+      "status": "sold",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -32,11 +32,34 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20022577.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf"
         }
       ]
     }
   ],
   "trades": [
+    {
+      "memberId": "T000480",
+      "assetRaw": "Space Exploration Technologies Corp. - Class A Common Stock (SPCX) [ST]",
+      "security": {
+        "ticker": "SPCX",
+        "kind": "treasury"
+      },
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 50001,
+        "hi": 100000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
+      "late": false,
+      "provenance": "both"
+    },
     {
       "memberId": "T000480",
       "assetRaw": "2000164887 SpaceX (SPCX) [OT]",
@@ -441,6 +464,10 @@
     },
     {
       "date": "2026-06-15",
+      "value": 75000.5
+    },
+    {
+      "date": "2026-11-17",
       "value": 75000.5
     }
   ],

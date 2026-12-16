@@ -318,20 +318,20 @@
         "state": "NJ",
         "active": true,
         "buyDates": [
+          "2026-11-11",
+          "2026-11-11",
+          "2026-11-11",
+          "2026-11-11",
           "2026-08-14",
           "2026-08-14",
           "2026-05-19",
           "2026-05-19",
           "2026-03-25",
-          "2026-03-25",
-          "2020-03-20",
-          "2020-03-20",
-          "2020-03-12",
-          "2020-03-12"
+          "2026-03-25"
         ],
         "latestRange": {
-          "lo": 500001,
-          "hi": 1000000
+          "lo": 15001,
+          "hi": 50000
         },
         "status": "sold"
       },
@@ -461,8 +461,32 @@
       "D": 3,
       "I": 0
     },
-    "latestBuyDate": "2026-09-25",
+    "latestBuyDate": "2026-11-20",
     "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20",
+          "2026-05-29",
+          "2026-04-14",
+          "2026-01-09",
+          "2025-11-18",
+          "2025-10-17",
+          "2025-08-05",
+          "2025-02-26",
+          "2020-12-22"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 88998
+        },
+        "status": "holds"
+      },
       {
         "memberId": "K000389",
         "name": "Ro Khanna",
@@ -485,29 +509,6 @@
         "latestRange": {
           "lo": 2002,
           "hi": 30000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-05-29",
-          "2026-04-14",
-          "2026-01-09",
-          "2025-11-18",
-          "2025-10-17",
-          "2025-08-05",
-          "2025-02-26",
-          "2020-12-22"
-        ],
-        "latestRange": {
-          "lo": 0,
-          "hi": 73998
         },
         "status": "holds"
       },
@@ -2700,7 +2701,7 @@
         ],
         "latestRange": {
           "lo": 0,
-          "hi": 40996
+          "hi": 23993
         },
         "status": "holds"
       },
@@ -3604,152 +3605,6 @@
   },
   {
     "security": {
-      "ticker": "SPCX",
-      "kind": "treasury"
-    },
-    "name": "SpaceX",
-    "ownersCount": 8,
-    "partySplit": {
-      "R": 6,
-      "D": 2,
-      "I": 0
-    },
-    "latestBuyDate": "2026-08-12",
-    "owners": [
-      {
-        "memberId": "S000168",
-        "name": "Maria Elvira Salazar",
-        "party": "R",
-        "chamber": "house",
-        "state": "FL",
-        "active": true,
-        "buyDates": [
-          "2026-08-12"
-        ],
-        "latestRange": {
-          "lo": 0,
-          "hi": 13999
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-06-18"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "M001204",
-        "name": "Daniel Meuser",
-        "party": "R",
-        "chamber": "house",
-        "state": "PA",
-        "active": true,
-        "buyDates": [
-          "2026-06-15"
-        ],
-        "latestRange": {
-          "lo": 15001,
-          "hi": 50000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "M001239",
-        "name": "John J. McGuire III",
-        "party": "R",
-        "chamber": "house",
-        "state": "VA",
-        "active": true,
-        "buyDates": [
-          "2026-06-15"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "T000480",
-        "name": "William R. Timmons IV",
-        "party": "R",
-        "chamber": "house",
-        "state": "SC",
-        "active": true,
-        "buyDates": [
-          "2026-06-15",
-          "2026-06-15"
-        ],
-        "latestRange": {
-          "lo": 100002,
-          "hi": 200000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "M001217",
-        "name": "Jared Moskowitz",
-        "party": "D",
-        "chamber": "house",
-        "state": "FL",
-        "active": true,
-        "buyDates": [
-          "2026-06-12"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "J000307",
-        "name": "John James",
-        "party": "R",
-        "chamber": "house",
-        "state": "MI",
-        "active": true,
-        "buyDates": [
-          "2026-06-12"
-        ],
-        "latestRange": {
-          "lo": 15001,
-          "hi": 50000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "M001136",
-        "name": "Lisa C. McClain",
-        "party": "R",
-        "chamber": "house",
-        "state": "MI",
-        "active": true,
-        "buyDates": [
-          "2025-09-12",
-          "2025-09-12"
-        ],
-        "latestRange": {
-          "lo": 200002,
-          "hi": 500000
-        },
-        "status": "stale"
-      }
-    ]
-  },
-  {
-    "security": {
       "ticker": "AVGO",
       "kind": "other"
     },
@@ -4570,6 +4425,152 @@
   },
   {
     "security": {
+      "ticker": "SPCX",
+      "kind": "treasury"
+    },
+    "name": "SpaceX",
+    "ownersCount": 7,
+    "partySplit": {
+      "R": 5,
+      "D": 2,
+      "I": 0
+    },
+    "latestBuyDate": "2026-08-12",
+    "owners": [
+      {
+        "memberId": "S000168",
+        "name": "Maria Elvira Salazar",
+        "party": "R",
+        "chamber": "house",
+        "state": "FL",
+        "active": true,
+        "buyDates": [
+          "2026-08-12"
+        ],
+        "latestRange": {
+          "lo": 0,
+          "hi": 13999
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-06-18"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "M001204",
+        "name": "Daniel Meuser",
+        "party": "R",
+        "chamber": "house",
+        "state": "PA",
+        "active": true,
+        "buyDates": [
+          "2026-06-15"
+        ],
+        "latestRange": {
+          "lo": 15001,
+          "hi": 50000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "M001239",
+        "name": "John J. McGuire III",
+        "party": "R",
+        "chamber": "house",
+        "state": "VA",
+        "active": true,
+        "buyDates": [
+          "2026-06-15"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "M001217",
+        "name": "Jared Moskowitz",
+        "party": "D",
+        "chamber": "house",
+        "state": "FL",
+        "active": true,
+        "buyDates": [
+          "2026-06-12"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "J000307",
+        "name": "John James",
+        "party": "R",
+        "chamber": "house",
+        "state": "MI",
+        "active": true,
+        "buyDates": [
+          "2026-06-12"
+        ],
+        "latestRange": {
+          "lo": 15001,
+          "hi": 50000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "M001136",
+        "name": "Lisa C. McClain",
+        "party": "R",
+        "chamber": "house",
+        "state": "MI",
+        "active": true,
+        "buyDates": [
+          "2025-09-12",
+          "2025-09-12"
+        ],
+        "latestRange": {
+          "lo": 200002,
+          "hi": 500000
+        },
+        "status": "stale"
+      },
+      {
+        "memberId": "T000480",
+        "name": "William R. Timmons IV",
+        "party": "R",
+        "chamber": "house",
+        "state": "SC",
+        "active": true,
+        "buyDates": [
+          "2026-06-15",
+          "2026-06-15"
+        ],
+        "latestRange": {
+          "lo": 100002,
+          "hi": 200000
+        },
+        "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
       "ticker": "WFC",
       "kind": "other"
     },
@@ -4592,8 +4593,8 @@
           "2026-10-20"
         ],
         "latestRange": {
-          "lo": 1001,
-          "hi": 15000
+          "lo": 0,
+          "hi": 13999
         },
         "status": "holds"
       },
@@ -5266,8 +5267,28 @@
       "D": 2,
       "I": 0
     },
-    "latestBuyDate": "2026-08-26",
+    "latestBuyDate": "2026-11-20",
     "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20",
+          "2026-07-17",
+          "2026-06-16",
+          "2026-03-13",
+          "2025-12-19"
+        ],
+        "latestRange": {
+          "lo": 3003,
+          "hi": 45000
+        },
+        "status": "holds"
+      },
       {
         "memberId": "F000472",
         "name": "Scott Franklin",
@@ -5278,25 +5299,6 @@
         "buyDates": [
           "2026-08-26",
           "2026-08-26"
-        ],
-        "latestRange": {
-          "lo": 2002,
-          "hi": 30000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-07-17",
-          "2026-06-16",
-          "2026-03-13",
-          "2025-12-19"
         ],
         "latestRange": {
           "lo": 2002,
@@ -5472,7 +5474,7 @@
       "D": 3,
       "I": 0
     },
-    "latestBuyDate": "2026-07-17",
+    "latestBuyDate": "2026-11-20",
     "owners": [
       {
         "memberId": "C001123",
@@ -5482,6 +5484,7 @@
         "state": "CA",
         "active": true,
         "buyDates": [
+          "2026-11-20",
           "2026-07-17",
           "2026-06-05",
           "2026-05-15",
@@ -5490,8 +5493,8 @@
           "2026-02-10"
         ],
         "latestRange": {
-          "lo": 4005,
-          "hi": 122998
+          "lo": 5006,
+          "hi": 137998
         },
         "status": "holds"
       },
@@ -5733,6 +5736,171 @@
         "latestRange": {
           "lo": 250001,
           "hi": 500000
+        },
+        "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
+      "ticker": "COIN",
+      "kind": "exchange"
+    },
+    "name": "Coinbase Global, Inc.",
+    "ownersCount": 5,
+    "partySplit": {
+      "R": 2,
+      "D": 3,
+      "I": 0
+    },
+    "latestBuyDate": "2026-11-20",
+    "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20",
+          "2026-07-17",
+          "2026-04-14",
+          "2026-01-30",
+          "2025-11-18",
+          "2025-10-17",
+          "2025-10-09"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "K000389",
+        "name": "Ro Khanna",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-09-04",
+          "2026-02-24",
+          "2026-01-29",
+          "2026-01-06",
+          "2025-06-23",
+          "2025-05-28"
+        ],
+        "latestRange": {
+          "lo": 2002,
+          "hi": 30000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "A000383",
+        "name": "Alan Armstrong",
+        "party": "R",
+        "chamber": "senate",
+        "state": "OK",
+        "active": true,
+        "buyDates": [
+          "2026-03-27"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "B001327",
+        "name": "Robert P. Bresnahan, Jr.",
+        "party": "R",
+        "chamber": "house",
+        "state": "PA",
+        "active": true,
+        "buyDates": [
+          "2025-06-24"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "stale"
+      },
+      {
+        "memberId": "F000479",
+        "name": "John Fetterman",
+        "party": "D",
+        "chamber": "senate",
+        "state": "PA",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "M001236",
+        "name": "Tim Moore",
+        "party": "R",
+        "chamber": "house",
+        "state": "NC",
+        "active": true,
+        "buyDates": [
+          "2025-09-11"
+        ],
+        "latestRange": {
+          "lo": 15001,
+          "hi": 50000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "S001229",
+        "name": "Jefferson Shreve",
+        "party": "R",
+        "chamber": "house",
+        "state": "IN",
+        "active": true,
+        "buyDates": [
+          "2025-05-08"
+        ],
+        "latestRange": {
+          "lo": 15001,
+          "hi": 50000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "G000599",
+        "name": "Daniel S. Goldman",
+        "party": "D",
+        "chamber": "house",
+        "state": "NY",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "T000488",
+        "name": "Shri Thanedar",
+        "party": "D",
+        "chamber": "house",
+        "state": "MI",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
         },
         "status": "sold"
       }
@@ -7104,170 +7272,6 @@
   },
   {
     "security": {
-      "ticker": "COIN",
-      "kind": "exchange"
-    },
-    "name": "Coinbase Global, Inc.",
-    "ownersCount": 4,
-    "partySplit": {
-      "R": 2,
-      "D": 2,
-      "I": 0
-    },
-    "latestBuyDate": "2026-09-04",
-    "owners": [
-      {
-        "memberId": "K000389",
-        "name": "Ro Khanna",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-09-04",
-          "2026-02-24",
-          "2026-01-29",
-          "2026-01-06",
-          "2025-06-23",
-          "2025-05-28"
-        ],
-        "latestRange": {
-          "lo": 2002,
-          "hi": 30000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "A000383",
-        "name": "Alan Armstrong",
-        "party": "R",
-        "chamber": "senate",
-        "state": "OK",
-        "active": true,
-        "buyDates": [
-          "2026-03-27"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "B001327",
-        "name": "Robert P. Bresnahan, Jr.",
-        "party": "R",
-        "chamber": "house",
-        "state": "PA",
-        "active": true,
-        "buyDates": [
-          "2025-06-24"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "stale"
-      },
-      {
-        "memberId": "F000479",
-        "name": "John Fetterman",
-        "party": "D",
-        "chamber": "senate",
-        "state": "PA",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-07-17",
-          "2026-04-14",
-          "2026-01-30",
-          "2025-11-18",
-          "2025-10-17",
-          "2025-10-09"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "M001236",
-        "name": "Tim Moore",
-        "party": "R",
-        "chamber": "house",
-        "state": "NC",
-        "active": true,
-        "buyDates": [
-          "2025-09-11"
-        ],
-        "latestRange": {
-          "lo": 15001,
-          "hi": 50000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "S001229",
-        "name": "Jefferson Shreve",
-        "party": "R",
-        "chamber": "house",
-        "state": "IN",
-        "active": true,
-        "buyDates": [
-          "2025-05-08"
-        ],
-        "latestRange": {
-          "lo": 15001,
-          "hi": 50000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "G000599",
-        "name": "Daniel S. Goldman",
-        "party": "D",
-        "chamber": "house",
-        "state": "NY",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "T000488",
-        "name": "Shri Thanedar",
-        "party": "D",
-        "chamber": "house",
-        "state": "MI",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "sold"
-      }
-    ]
-  },
-  {
-    "security": {
       "ticker": "COST",
       "kind": "other"
     },
@@ -7277,8 +7281,25 @@
       "D": 2,
       "I": 0
     },
-    "latestBuyDate": "2026-07-10",
+    "latestBuyDate": "2026-11-09",
     "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-09",
+          "2026-01-30"
+        ],
+        "latestRange": {
+          "lo": 2002,
+          "hi": 30000
+        },
+        "status": "holds"
+      },
       {
         "memberId": "N000189",
         "name": "Dan Newhouse",
@@ -7288,22 +7309,6 @@
         "active": true,
         "buyDates": [
           "2026-07-10"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-01-30"
         ],
         "latestRange": {
           "lo": 1001,
@@ -7600,8 +7605,8 @@
           "2026-08-27"
         ],
         "latestRange": {
-          "lo": 15001,
-          "hi": 50000
+          "lo": 1,
+          "hi": 48999
         },
         "status": "holds"
       },
@@ -7657,104 +7662,6 @@
         "party": "D",
         "chamber": "house",
         "state": "MA",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "sold"
-      }
-    ]
-  },
-  {
-    "security": {
-      "ticker": "FIS",
-      "kind": "other"
-    },
-    "ownersCount": 4,
-    "partySplit": {
-      "R": 2,
-      "D": 2,
-      "I": 0
-    },
-    "latestBuyDate": "2026-10-20",
-    "owners": [
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-10-20",
-          "2026-06-16",
-          "2026-03-13",
-          "2025-12-19"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "N000189",
-        "name": "Dan Newhouse",
-        "party": "R",
-        "chamber": "house",
-        "state": "WA",
-        "active": true,
-        "buyDates": [
-          "2026-07-10"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "W000804",
-        "name": "Robert J. Wittman",
-        "party": "R",
-        "chamber": "house",
-        "state": "VA",
-        "active": true,
-        "buyDates": [
-          "2015-09-15"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "stale"
-      },
-      {
-        "memberId": "P000608",
-        "name": "Scott H. Peters",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2015-07-10",
-          "2015-06-26",
-          "2015-06-23"
-        ],
-        "latestRange": {
-          "lo": 45003,
-          "hi": 150000
-        },
-        "status": "stale"
-      },
-      {
-        "memberId": "J000310",
-        "name": "Julie Johnson",
-        "party": "D",
-        "chamber": "house",
-        "state": "TX",
         "active": true,
         "buyDates": [],
         "latestRange": {
@@ -8175,202 +8082,6 @@
         "party": "R",
         "chamber": "house",
         "state": "TX",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "sold"
-      }
-    ]
-  },
-  {
-    "security": {
-      "ticker": "IBM",
-      "kind": "other"
-    },
-    "ownersCount": 4,
-    "partySplit": {
-      "R": 1,
-      "D": 3,
-      "I": 0
-    },
-    "latestBuyDate": "2026-09-10",
-    "owners": [
-      {
-        "memberId": "D000399",
-        "name": "Lloyd Doggett",
-        "party": "D",
-        "chamber": "house",
-        "state": "TX",
-        "active": true,
-        "buyDates": [
-          "2026-09-10",
-          "2026-06-10",
-          "2026-03-10",
-          "2025-12-12",
-          "2020-03-11",
-          "2019-12-10",
-          "2019-09-11",
-          "2019-06-11",
-          "2019-03-12",
-          "2018-12-11"
-        ],
-        "latestRange": {
-          "lo": 11011,
-          "hi": 165000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-08-18",
-          "2026-04-14",
-          "2025-12-19"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "L000595",
-        "name": "Julia Letlow",
-        "party": "R",
-        "chamber": "house",
-        "state": "LA",
-        "active": true,
-        "buyDates": [
-          "2026-02-02",
-          "2025-10-22"
-        ],
-        "latestRange": {
-          "lo": 2002,
-          "hi": 30000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "D000624",
-        "name": "Debbie Dingell",
-        "party": "D",
-        "chamber": "house",
-        "state": "MI",
-        "active": true,
-        "buyDates": [
-          "2017-08-14"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "stale"
-      },
-      {
-        "memberId": "S000168",
-        "name": "Maria Elvira Salazar",
-        "party": "R",
-        "chamber": "house",
-        "state": "FL",
-        "active": true,
-        "buyDates": [
-          "2026-05-21"
-        ],
-        "latestRange": {
-          "lo": 1,
-          "hi": 48999
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "T000490",
-        "name": "David J. Taylor",
-        "party": "R",
-        "chamber": "house",
-        "state": "OH",
-        "active": true,
-        "buyDates": [
-          "2026-01-08",
-          "2026-01-08"
-        ],
-        "latestRange": {
-          "lo": 15001,
-          "hi": 50000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "S000250",
-        "name": "Pete Sessions",
-        "party": "R",
-        "chamber": "house",
-        "state": "TX",
-        "active": true,
-        "buyDates": [
-          "2013-04-22"
-        ],
-        "latestRange": {
-          "lo": 2002,
-          "hi": 30000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "J000309",
-        "name": "Jonathan L. Jackson",
-        "party": "D",
-        "chamber": "house",
-        "state": "IL",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 51002,
-          "hi": 115000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "G000583",
-        "name": "Josh Gottheimer",
-        "party": "D",
-        "chamber": "house",
-        "state": "NJ",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "J000310",
-        "name": "Julie Johnson",
-        "party": "D",
-        "chamber": "house",
-        "state": "TX",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "sold"
-      },
-      {
-        "memberId": "V000139",
-        "name": "Matt Van Epps",
-        "party": "R",
-        "chamber": "house",
-        "state": "TN",
         "active": true,
         "buyDates": [],
         "latestRange": {
@@ -9211,8 +8922,8 @@
           "2026-04-14"
         ],
         "latestRange": {
-          "lo": 1001,
-          "hi": 28999
+          "lo": 0,
+          "hi": 27998
         },
         "status": "holds"
       },
@@ -10069,8 +9780,8 @@
           "2026-01-09"
         ],
         "latestRange": {
-          "lo": 2002,
-          "hi": 30000
+          "lo": 0,
+          "hi": 28999
         },
         "status": "holds"
       },
@@ -10363,6 +10074,104 @@
   },
   {
     "security": {
+      "ticker": "FIS",
+      "kind": "other"
+    },
+    "ownersCount": 3,
+    "partySplit": {
+      "R": 2,
+      "D": 1,
+      "I": 0
+    },
+    "latestBuyDate": "2026-10-20",
+    "owners": [
+      {
+        "memberId": "N000189",
+        "name": "Dan Newhouse",
+        "party": "R",
+        "chamber": "house",
+        "state": "WA",
+        "active": true,
+        "buyDates": [
+          "2026-07-10"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "W000804",
+        "name": "Robert J. Wittman",
+        "party": "R",
+        "chamber": "house",
+        "state": "VA",
+        "active": true,
+        "buyDates": [
+          "2015-09-15"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "stale"
+      },
+      {
+        "memberId": "P000608",
+        "name": "Scott H. Peters",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2015-07-10",
+          "2015-06-26",
+          "2015-06-23"
+        ],
+        "latestRange": {
+          "lo": 45003,
+          "hi": 150000
+        },
+        "status": "stale"
+      },
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-10-20",
+          "2026-06-16",
+          "2026-03-13",
+          "2025-12-19"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "J000310",
+        "name": "Julie Johnson",
+        "party": "D",
+        "chamber": "house",
+        "state": "TX",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
       "ticker": "GE",
       "kind": "other"
     },
@@ -10648,6 +10457,202 @@
   },
   {
     "security": {
+      "ticker": "IBM",
+      "kind": "other"
+    },
+    "ownersCount": 3,
+    "partySplit": {
+      "R": 1,
+      "D": 2,
+      "I": 0
+    },
+    "latestBuyDate": "2026-09-10",
+    "owners": [
+      {
+        "memberId": "D000399",
+        "name": "Lloyd Doggett",
+        "party": "D",
+        "chamber": "house",
+        "state": "TX",
+        "active": true,
+        "buyDates": [
+          "2026-09-10",
+          "2026-06-10",
+          "2026-03-10",
+          "2025-12-12",
+          "2020-03-11",
+          "2019-12-10",
+          "2019-09-11",
+          "2019-06-11",
+          "2019-03-12",
+          "2018-12-11"
+        ],
+        "latestRange": {
+          "lo": 11011,
+          "hi": 165000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "L000595",
+        "name": "Julia Letlow",
+        "party": "R",
+        "chamber": "house",
+        "state": "LA",
+        "active": true,
+        "buyDates": [
+          "2026-02-02",
+          "2025-10-22"
+        ],
+        "latestRange": {
+          "lo": 2002,
+          "hi": 30000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "D000624",
+        "name": "Debbie Dingell",
+        "party": "D",
+        "chamber": "house",
+        "state": "MI",
+        "active": true,
+        "buyDates": [
+          "2017-08-14"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "stale"
+      },
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-08-18",
+          "2026-04-14",
+          "2025-12-19"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "S000168",
+        "name": "Maria Elvira Salazar",
+        "party": "R",
+        "chamber": "house",
+        "state": "FL",
+        "active": true,
+        "buyDates": [
+          "2026-05-21"
+        ],
+        "latestRange": {
+          "lo": 1,
+          "hi": 48999
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "T000490",
+        "name": "David J. Taylor",
+        "party": "R",
+        "chamber": "house",
+        "state": "OH",
+        "active": true,
+        "buyDates": [
+          "2026-01-08",
+          "2026-01-08"
+        ],
+        "latestRange": {
+          "lo": 15001,
+          "hi": 50000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "S000250",
+        "name": "Pete Sessions",
+        "party": "R",
+        "chamber": "house",
+        "state": "TX",
+        "active": true,
+        "buyDates": [
+          "2013-04-22"
+        ],
+        "latestRange": {
+          "lo": 2002,
+          "hi": 30000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "J000309",
+        "name": "Jonathan L. Jackson",
+        "party": "D",
+        "chamber": "house",
+        "state": "IL",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 51002,
+          "hi": 115000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "G000583",
+        "name": "Josh Gottheimer",
+        "party": "D",
+        "chamber": "house",
+        "state": "NJ",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "J000310",
+        "name": "Julie Johnson",
+        "party": "D",
+        "chamber": "house",
+        "state": "TX",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "V000139",
+        "name": "Matt Van Epps",
+        "party": "R",
+        "chamber": "house",
+        "state": "TN",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
       "ticker": "ICE",
       "kind": "other"
     },
@@ -10734,6 +10739,83 @@
         "latestRange": {
           "lo": 1001,
           "hi": 15000
+        },
+        "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
+      "ticker": "KLAC",
+      "kind": "other"
+    },
+    "ownersCount": 3,
+    "partySplit": {
+      "R": 2,
+      "D": 1,
+      "I": 0
+    },
+    "latestBuyDate": "2026-11-20",
+    "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "R000619",
+        "name": "Michael A. Rulli",
+        "party": "R",
+        "chamber": "house",
+        "state": "OH",
+        "active": true,
+        "buyDates": [
+          "2026-07-01"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "H001096",
+        "name": "Harriet M. Hageman",
+        "party": "R",
+        "chamber": "house",
+        "state": "WY",
+        "active": true,
+        "buyDates": [
+          "2026-04-21"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "K000375",
+        "name": "William R. Keating",
+        "party": "D",
+        "chamber": "house",
+        "state": "MA",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 15001,
+          "hi": 50000
         },
         "status": "sold"
       }
@@ -10922,87 +11004,6 @@
         "state": "MO",
         "active": true,
         "buyDates": [],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "sold"
-      }
-    ]
-  },
-  {
-    "security": {
-      "ticker": "MRVL",
-      "kind": "other"
-    },
-    "ownersCount": 3,
-    "partySplit": {
-      "R": 2,
-      "D": 1,
-      "I": 0
-    },
-    "latestBuyDate": "2026-11-11",
-    "owners": [
-      {
-        "memberId": "S000168",
-        "name": "Maria Elvira Salazar",
-        "party": "R",
-        "chamber": "house",
-        "state": "FL",
-        "active": true,
-        "buyDates": [
-          "2026-11-11",
-          "2026-04-06"
-        ],
-        "latestRange": {
-          "lo": 1002,
-          "hi": 63999
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-07-17"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "D000032",
-        "name": "Byron Donalds",
-        "party": "R",
-        "chamber": "house",
-        "state": "FL",
-        "active": true,
-        "buyDates": [
-          "2026-04-02",
-          "2026-04-02"
-        ],
-        "latestRange": {
-          "lo": 2002,
-          "hi": 30000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "H001096",
-        "name": "Harriet M. Hageman",
-        "party": "R",
-        "chamber": "house",
-        "state": "WY",
-        "active": true,
-        "buyDates": [
-          "2026-09-16"
-        ],
         "latestRange": {
           "lo": 1001,
           "hi": 15000
@@ -12982,7 +12983,7 @@
         ],
         "latestRange": {
           "lo": 0,
-          "hi": 13999
+          "hi": 11997
         },
         "status": "holds"
       }
@@ -12999,8 +13000,25 @@
       "D": 2,
       "I": 0
     },
-    "latestBuyDate": "2026-07-28",
+    "latestBuyDate": "2026-11-20",
     "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20",
+          "2026-01-30"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 28999
+        },
+        "status": "holds"
+      },
       {
         "memberId": "P000197",
         "name": "Nancy Pelosi",
@@ -13017,22 +13035,6 @@
         "latestRange": {
           "lo": 3000004,
           "hi": 12000000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-01-30"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
         },
         "status": "holds"
       }
@@ -13558,8 +13560,8 @@
           "2026-01-09"
         ],
         "latestRange": {
-          "lo": 2002,
-          "hi": 30000
+          "lo": 0,
+          "hi": 28999
         },
         "status": "holds"
       },
@@ -13723,7 +13725,7 @@
       "D": 2,
       "I": 0
     },
-    "latestBuyDate": "2026-10-20",
+    "latestBuyDate": "2026-11-20",
     "owners": [
       {
         "memberId": "C001123",
@@ -13733,13 +13735,14 @@
         "state": "CA",
         "active": true,
         "buyDates": [
+          "2026-11-20",
           "2026-10-20",
           "2026-06-16",
           "2026-01-09"
         ],
         "latestRange": {
-          "lo": 1001,
-          "hi": 15000
+          "lo": 2002,
+          "hi": 30000
         },
         "status": "holds"
       },
@@ -14095,7 +14098,7 @@
       "D": 2,
       "I": 0
     },
-    "latestBuyDate": "2026-07-17",
+    "latestBuyDate": "2026-11-20",
     "owners": [
       {
         "memberId": "C001123",
@@ -14105,13 +14108,14 @@
         "state": "CA",
         "active": true,
         "buyDates": [
+          "2026-11-20",
           "2026-07-17",
           "2026-05-15",
           "2026-03-13"
         ],
         "latestRange": {
-          "lo": 2002,
-          "hi": 30000
+          "lo": 3003,
+          "hi": 45000
         },
         "status": "holds"
       },
@@ -15384,6 +15388,72 @@
   },
   {
     "security": {
+      "ticker": "GIS",
+      "kind": "other"
+    },
+    "ownersCount": 2,
+    "partySplit": {
+      "R": 1,
+      "D": 1,
+      "I": 0
+    },
+    "latestBuyDate": "2026-11-20",
+    "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20",
+          "2026-06-16",
+          "2025-12-19"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "H001096",
+        "name": "Harriet M. Hageman",
+        "party": "R",
+        "chamber": "house",
+        "state": "WY",
+        "active": true,
+        "buyDates": [
+          "2026-08-27",
+          "2026-08-26",
+          "2026-05-06",
+          "2026-05-06"
+        ],
+        "latestRange": {
+          "lo": 18004,
+          "hi": 95000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "F000462",
+        "name": "Lois Frankel",
+        "party": "D",
+        "chamber": "house",
+        "state": "FL",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
       "ticker": "GLW",
       "kind": "other"
     },
@@ -15825,6 +15895,70 @@
   },
   {
     "security": {
+      "ticker": "IP",
+      "kind": "other"
+    },
+    "ownersCount": 2,
+    "partySplit": {
+      "R": 1,
+      "D": 1,
+      "I": 0
+    },
+    "latestBuyDate": "2026-11-20",
+    "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "F000450",
+        "name": "Virginia Foxx",
+        "party": "R",
+        "chamber": "house",
+        "state": "NC",
+        "active": true,
+        "buyDates": [
+          "2017-08-10",
+          "2017-04-12"
+        ],
+        "latestRange": {
+          "lo": 30002,
+          "hi": 100000
+        },
+        "status": "stale"
+      },
+      {
+        "memberId": "J000310",
+        "name": "Julie Johnson",
+        "party": "D",
+        "chamber": "house",
+        "state": "TX",
+        "active": true,
+        "buyDates": [
+          "2025-10-30"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
       "ticker": "IR",
       "kind": "other"
     },
@@ -16095,67 +16229,6 @@
   },
   {
     "security": {
-      "ticker": "KLAC",
-      "kind": "other"
-    },
-    "ownersCount": 2,
-    "partySplit": {
-      "R": 2,
-      "D": 0,
-      "I": 0
-    },
-    "latestBuyDate": "2026-07-01",
-    "owners": [
-      {
-        "memberId": "R000619",
-        "name": "Michael A. Rulli",
-        "party": "R",
-        "chamber": "house",
-        "state": "OH",
-        "active": true,
-        "buyDates": [
-          "2026-07-01"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "H001096",
-        "name": "Harriet M. Hageman",
-        "party": "R",
-        "chamber": "house",
-        "state": "WY",
-        "active": true,
-        "buyDates": [
-          "2026-04-21"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "K000375",
-        "name": "William R. Keating",
-        "party": "D",
-        "chamber": "house",
-        "state": "MA",
-        "active": true,
-        "buyDates": [],
-        "latestRange": {
-          "lo": 15001,
-          "hi": 50000
-        },
-        "status": "sold"
-      }
-    ]
-  },
-  {
-    "security": {
       "ticker": "LIN",
       "kind": "other"
     },
@@ -16231,54 +16304,6 @@
           "hi": 15000
         },
         "status": "sold"
-      }
-    ]
-  },
-  {
-    "security": {
-      "ticker": "LITE",
-      "kind": "other"
-    },
-    "ownersCount": 2,
-    "partySplit": {
-      "R": 0,
-      "D": 2,
-      "I": 0
-    },
-    "latestBuyDate": "2026-10-20",
-    "owners": [
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-10-20",
-          "2026-04-14"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
-      {
-        "memberId": "G000583",
-        "name": "Josh Gottheimer",
-        "party": "D",
-        "chamber": "house",
-        "state": "NJ",
-        "active": true,
-        "buyDates": [
-          "2026-05-22"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
       }
     ]
   },
@@ -16712,33 +16737,17 @@
   },
   {
     "security": {
-      "ticker": "MRNA",
+      "ticker": "MRVL",
       "kind": "other"
     },
     "ownersCount": 2,
     "partySplit": {
-      "R": 1,
-      "D": 1,
+      "R": 2,
+      "D": 0,
       "I": 0
     },
-    "latestBuyDate": "2026-10-20",
+    "latestBuyDate": "2026-11-11",
     "owners": [
-      {
-        "memberId": "C001123",
-        "name": "Gil Cisneros",
-        "party": "D",
-        "chamber": "house",
-        "state": "CA",
-        "active": true,
-        "buyDates": [
-          "2026-10-20"
-        ],
-        "latestRange": {
-          "lo": 1001,
-          "hi": 15000
-        },
-        "status": "holds"
-      },
       {
         "memberId": "S000168",
         "name": "Maria Elvira Salazar",
@@ -16747,13 +16756,63 @@
         "state": "FL",
         "active": true,
         "buyDates": [
-          "2026-08-19"
+          "2026-11-11",
+          "2026-04-06"
         ],
         "latestRange": {
-          "lo": 0,
-          "hi": 12998
+          "lo": 1002,
+          "hi": 63999
         },
         "status": "holds"
+      },
+      {
+        "memberId": "D000032",
+        "name": "Byron Donalds",
+        "party": "R",
+        "chamber": "house",
+        "state": "FL",
+        "active": true,
+        "buyDates": [
+          "2026-04-02",
+          "2026-04-02"
+        ],
+        "latestRange": {
+          "lo": 2002,
+          "hi": 30000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "H001096",
+        "name": "Harriet M. Hageman",
+        "party": "R",
+        "chamber": "house",
+        "state": "WY",
+        "active": true,
+        "buyDates": [
+          "2026-09-16"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      },
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-07-17"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
       }
     ]
   },
@@ -17056,6 +17115,53 @@
           "hi": 15000
         },
         "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
+      "ticker": "OKTA",
+      "kind": "other"
+    },
+    "ownersCount": 2,
+    "partySplit": {
+      "R": 1,
+      "D": 1,
+      "I": 0
+    },
+    "latestBuyDate": "2026-11-20",
+    "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "S000168",
+        "name": "Maria Elvira Salazar",
+        "party": "R",
+        "chamber": "house",
+        "state": "FL",
+        "active": true,
+        "buyDates": [
+          "2026-09-04"
+        ],
+        "latestRange": {
+          "lo": 0,
+          "hi": 13999
+        },
+        "status": "holds"
       }
     ]
   },
@@ -19036,6 +19142,69 @@
   },
   {
     "security": {
+      "ticker": "WDC",
+      "kind": "other"
+    },
+    "ownersCount": 2,
+    "partySplit": {
+      "R": 1,
+      "D": 1,
+      "I": 0
+    },
+    "latestBuyDate": "2026-11-20",
+    "owners": [
+      {
+        "memberId": "C001123",
+        "name": "Gil Cisneros",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
+        "active": true,
+        "buyDates": [
+          "2026-11-20",
+          "2026-07-17"
+        ],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "holds"
+      },
+      {
+        "memberId": "F000450",
+        "name": "Virginia Foxx",
+        "party": "R",
+        "chamber": "house",
+        "state": "NC",
+        "active": true,
+        "buyDates": [
+          "2017-03-21",
+          "2017-03-20"
+        ],
+        "latestRange": {
+          "lo": 16002,
+          "hi": 65000
+        },
+        "status": "stale"
+      },
+      {
+        "memberId": "M001239",
+        "name": "John J. McGuire III",
+        "party": "R",
+        "chamber": "house",
+        "state": "VA",
+        "active": true,
+        "buyDates": [],
+        "latestRange": {
+          "lo": 1001,
+          "hi": 15000
+        },
+        "status": "sold"
+      }
+    ]
+  },
+  {
+    "security": {
       "ticker": "WPM",
       "kind": "other"
     },
@@ -19355,7 +19524,7 @@
       "D": 1,
       "I": 0
     },
-    "latestBuyDate": "2026-09-29",
+    "latestBuyDate": "2026-11-12",
     "owners": [
       {
         "memberId": "C001123",
@@ -19365,11 +19534,12 @@
         "state": "CA",
         "active": true,
         "buyDates": [
+          "2026-11-12",
           "2026-09-29"
         ],
         "latestRange": {
-          "lo": 1001,
-          "hi": 15000
+          "lo": 2002,
+          "hi": 30000
         },
         "status": "holds"
       },

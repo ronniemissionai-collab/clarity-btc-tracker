@@ -88,11 +88,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-07-17",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -103,6 +103,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -117,8 +121,8 @@
         "lo": 0,
         "hi": 12998
       },
-      "status": "holds",
-      "asOf": "2026-07-24",
+      "status": "sold",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -133,9 +137,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
-      "note": "partial sale 2026-05-15; partial sale 2026-07-24"
+      "note": "partial sale 2026-05-15; partial sale 2026-07-24; partial sales through 2026-11-12 exhausted the disclosed range"
     },
     {
       "memberId": "C001123",
@@ -213,11 +221,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 43999
+        "lo": 0,
+        "hi": 42998
       },
       "status": "holds",
-      "asOf": "2026-09-29",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -232,9 +240,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
-      "note": "partial sale 2026-03-27"
+      "note": "partial sale 2026-03-27; partial sale 2026-11-12"
     },
     {
       "memberId": "C001123",
@@ -391,16 +403,39 @@
     {
       "memberId": "C001123",
       "security": {
+        "ticker": "ALKT",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "sold",
+      "asOf": "2026-11-05",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "C001123",
+      "security": {
         "ticker": "AMD",
         "kind": "other"
       },
       "owner": "self",
       "range": {
-        "lo": 4005,
-        "hi": 122998
+        "lo": 5006,
+        "hi": 137998
       },
       "status": "holds",
-      "asOf": "2026-08-18",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -431,6 +466,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
       "note": "partial sale 2026-03-13; partial sale 2026-08-18"
@@ -506,10 +545,10 @@
       "owner": "self",
       "range": {
         "lo": 0,
-        "hi": 13999
+        "hi": 11997
       },
       "status": "holds",
-      "asOf": "2026-03-25",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -520,9 +559,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
-      "note": "partial sale 2026-03-25"
+      "note": "partial sale 2026-03-25; partial sale 2026-11-12; partial sale 2026-11-20"
     },
     {
       "memberId": "C001123",
@@ -647,52 +690,19 @@
       },
       "owner": "self",
       "range": {
-        "lo": 0,
-        "hi": 40994
+        "lo": 1001,
+        "hi": 15000
       },
-      "status": "sold",
-      "asOf": "2026-10-20",
+      "status": "holds",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033762.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034144.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034500.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034713.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ],
-      "note": "partial sale 2026-02-05; partial sale 2026-02-10; partial sale 2026-03-18; partial sale 2026-04-14; partial sale 2026-08-18; partial sale 2026-10-14"
+      ]
     },
     {
       "memberId": "C001123",
@@ -702,11 +712,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 0,
+        "hi": 28999
       },
       "status": "holds",
-      "asOf": "2026-10-20",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -717,8 +727,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-20"
     },
     {
       "memberId": "C001123",
@@ -987,11 +1002,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-03-03",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -1002,6 +1017,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -1175,18 +1194,23 @@
       "owner": "self",
       "range": {
         "lo": 1001,
-        "hi": 15000
+        "hi": 28999
       },
       "status": "holds",
-      "asOf": "2026-01-30",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033983.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-09"
     },
     {
       "memberId": "C001123",
@@ -1362,17 +1386,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-10-09",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -1384,11 +1412,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-06-30",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -1399,6 +1427,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034906.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -1678,8 +1710,8 @@
         "lo": 2002,
         "hi": 30000
       },
-      "status": "holds",
-      "asOf": "2026-08-20",
+      "status": "sold",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -1690,6 +1722,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -1723,11 +1759,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 0,
+        "hi": 28999
       },
       "status": "holds",
-      "asOf": "2026-10-20",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -1738,6 +1774,33 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ],
+      "note": "partial sale 2026-11-20"
+    },
+    {
+      "memberId": "C001123",
+      "security": {
+        "ticker": "CHGCF",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-13",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -1903,17 +1966,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-10-20",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -2079,18 +2146,14 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "sold",
-      "asOf": "2026-08-18",
+      "status": "holds",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -2105,18 +2168,14 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "sold",
-      "asOf": "2026-08-18",
+      "status": "holds",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -2151,17 +2210,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-07-16",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -2173,11 +2236,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 4004,
-        "hi": 60000
+        "lo": 19005,
+        "hi": 110000
       },
       "status": "holds",
-      "asOf": "2026-10-14",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -2196,6 +2259,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -2229,17 +2296,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-01-30",
+      "asOf": "2026-11-09",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033983.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -2364,11 +2435,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-07-17",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -2379,6 +2450,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -2390,11 +2465,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 0,
+        "hi": 28999
       },
       "status": "holds",
-      "asOf": "2026-10-20",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -2405,8 +2480,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-20"
     },
     {
       "memberId": "C001123",
@@ -2586,11 +2666,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-09-29",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -2601,6 +2681,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -2673,6 +2757,28 @@
         }
       ],
       "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "C001123",
+      "security": {
+        "ticker": "DB",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-17",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ]
     },
     {
       "memberId": "C001123",
@@ -2806,6 +2912,28 @@
     {
       "memberId": "C001123",
       "security": {
+        "ticker": "DELL",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "C001123",
+      "security": {
         "ticker": "DIS",
         "kind": "other"
       },
@@ -2913,17 +3041,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-06-30",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034906.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -3067,6 +3199,29 @@
     {
       "memberId": "C001123",
       "security": {
+        "ticker": "ENPH",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "sold",
+      "asOf": "2026-11-12",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "C001123",
+      "security": {
         "ticker": "EOG",
         "kind": "other"
       },
@@ -3202,19 +3357,24 @@
       },
       "owner": "self",
       "range": {
-        "lo": 15001,
-        "hi": 50000
+        "lo": 1,
+        "hi": 48999
       },
       "status": "holds",
-      "asOf": "2026-08-27",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-12-01"
     },
     {
       "memberId": "C001123",
@@ -3271,18 +3431,14 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "sold",
-      "asOf": "2026-05-15",
+      "status": "holds",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034713.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -3371,14 +3527,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-02-03",
+      "status": "sold",
+      "asOf": "2026-11-27",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033983.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -3393,14 +3553,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-10-20",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -3528,14 +3692,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-10-20",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -3876,18 +4044,14 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "sold",
-      "asOf": "2026-10-20",
+      "status": "holds",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034906.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -4206,14 +4370,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-04-14",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034500.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -4280,14 +4448,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-08-18",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -4448,17 +4620,16 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "sold",
-      "asOf": "2026-04-14",
+      "status": "holds",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034500.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ],
-      "note": "sale reported by PTR with no annual baseline in our coverage"
+      ]
     },
     {
       "memberId": "C001123",
@@ -4693,6 +4864,28 @@
     {
       "memberId": "C001123",
       "security": {
+        "ticker": "KLAC",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "C001123",
+      "security": {
         "ticker": "KMI",
         "kind": "other"
       },
@@ -4720,17 +4913,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-08-19",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -4900,14 +5097,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-10-20",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -5318,11 +5519,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 16002,
-        "hi": 65000
+        "lo": 1002,
+        "hi": 63999
       },
       "status": "holds",
-      "asOf": "2026-09-17",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -5333,8 +5534,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-12"
     },
     {
       "memberId": "C001123",
@@ -5344,11 +5550,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 0,
-        "hi": 13999
+        "lo": 1001,
+        "hi": 28999
       },
       "status": "holds",
-      "asOf": "2026-04-14",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -5359,6 +5565,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034500.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
       "note": "partial sale 2026-04-14"
@@ -5374,14 +5584,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-10-08",
+      "status": "sold",
+      "asOf": "2026-11-13",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -5418,14 +5632,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-10-20",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -5440,14 +5658,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-07-17",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -5670,17 +5892,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-08-07",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -5719,11 +5945,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-07-10",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -5734,6 +5960,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -5836,10 +6066,10 @@
       "owner": "self",
       "range": {
         "lo": 0,
-        "hi": 40996
+        "hi": 23993
       },
       "status": "holds",
-      "asOf": "2026-10-20",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -5866,9 +6096,35 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
-      "note": "partial sale 2026-03-25; partial sale 2026-04-14; partial sale 2026-08-18; partial sale 2026-10-20"
+      "note": "partial sale 2026-03-25; partial sale 2026-04-14; partial sale 2026-08-18; partial sale 2026-10-20; partial sale 2026-11-13; partial sale 2026-11-20"
+    },
+    {
+      "memberId": "C001123",
+      "security": {
+        "ticker": "NVS",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-23",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ]
     },
     {
       "memberId": "C001123",
@@ -5903,14 +6159,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-04-14",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034500.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -5982,6 +6242,28 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034144.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "C001123",
+      "security": {
+        "ticker": "OKTA",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -6254,6 +6536,28 @@
     {
       "memberId": "C001123",
       "security": {
+        "ticker": "PBT",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-23",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "C001123",
+      "security": {
         "ticker": "PCVX",
         "kind": "other"
       },
@@ -6408,8 +6712,8 @@
         "lo": 1001,
         "hi": 28999
       },
-      "status": "holds",
-      "asOf": "2026-10-20",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -6424,6 +6728,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
       "note": "partial sale 2026-09-18"
@@ -6602,11 +6910,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 16002,
-        "hi": 65000
+        "lo": 1002,
+        "hi": 63999
       },
       "status": "holds",
-      "asOf": "2026-08-27",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -6617,8 +6925,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-20"
     },
     {
       "memberId": "C001123",
@@ -6909,10 +7222,10 @@
       "owner": "self",
       "range": {
         "lo": 0,
-        "hi": 46996
+        "hi": 45995
       },
       "status": "holds",
-      "asOf": "2026-10-27",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -6931,9 +7244,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
-      "note": "partial sale 2026-09-03; partial sale 2026-09-04; partial sale 2026-09-09; partial sale 2026-10-27"
+      "note": "partial sale 2026-09-03; partial sale 2026-09-04; partial sale 2026-09-09; partial sale 2026-10-27; partial sale 2026-11-17"
     },
     {
       "memberId": "C001123",
@@ -7191,11 +7508,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 2002,
-        "hi": 30000
+        "lo": 3003,
+        "hi": 45000
       },
       "status": "holds",
-      "asOf": "2026-08-11",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -7206,6 +7523,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -7280,6 +7601,28 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "C001123",
+      "security": {
+        "ticker": "SKYD",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -8091,11 +8434,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 0,
-        "hi": 73998
+        "lo": 1001,
+        "hi": 88998
       },
       "status": "holds",
-      "asOf": "2026-08-18",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -8130,6 +8473,10 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
       "note": "partial sale 2026-03-13; partial sale 2026-08-18"
@@ -8198,6 +8545,28 @@
         }
       ],
       "note": "partial sale 2026-09-18"
+    },
+    {
+      "memberId": "C001123",
+      "security": {
+        "ticker": "TTWO",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ]
     },
     {
       "memberId": "C001123",
@@ -8325,17 +8694,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-03-03",
+      "asOf": "2026-12-01",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -8427,6 +8800,29 @@
     {
       "memberId": "C001123",
       "security": {
+        "ticker": "UTZ",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "status": "sold",
+      "asOf": "2026-11-23",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "C001123",
+      "security": {
         "ticker": "VCYT",
         "kind": "other"
       },
@@ -8507,11 +8903,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 5005,
-        "hi": 75000
+        "lo": 0,
+        "hi": 59999
       },
       "status": "holds",
-      "asOf": "2026-06-24",
+      "asOf": "2026-11-17",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -8526,8 +8922,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034906.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-17"
     },
     {
       "memberId": "C001123",
@@ -8599,19 +9000,24 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 0,
+        "hi": 13999
       },
       "status": "holds",
-      "asOf": "2026-01-30",
+      "asOf": "2026-11-09",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033983.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-09"
     },
     {
       "memberId": "C001123",
@@ -8621,11 +9027,11 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 28999
+        "lo": 0,
+        "hi": 27998
       },
       "status": "holds",
-      "asOf": "2026-09-18",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
@@ -8640,9 +9046,13 @@
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ],
-      "note": "partial sale 2026-07-17"
+      "note": "partial sale 2026-07-17; partial sale 2026-11-20"
     },
     {
       "memberId": "C001123",
@@ -8734,14 +9144,18 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "holds",
-      "asOf": "2026-08-18",
+      "status": "sold",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -8756,18 +9170,14 @@
         "lo": 1001,
         "hi": 15000
       },
-      "status": "sold",
-      "asOf": "2026-09-18",
+      "status": "holds",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf"
-        },
-        {
-          "kind": "filing",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -8779,19 +9189,24 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 0,
+        "hi": 13999
       },
       "status": "holds",
-      "asOf": "2026-10-20",
+      "asOf": "2026-11-20",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
-      ]
+      ],
+      "note": "partial sale 2026-11-20"
     },
     {
       "memberId": "C001123",
@@ -8871,17 +9286,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-09-18",
+      "asOf": "2026-11-13",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -8941,17 +9360,21 @@
       },
       "owner": "self",
       "range": {
-        "lo": 1001,
-        "hi": 15000
+        "lo": 2002,
+        "hi": 30000
       },
       "status": "holds",
-      "asOf": "2026-09-29",
+      "asOf": "2026-11-12",
       "extraction": "pdf-text",
       "verification": "unverified",
       "sources": [
         {
           "kind": "filing",
           "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf"
+        },
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
         }
       ]
     },
@@ -9004,6 +9427,1281 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "C001123",
+      "assetRaw": "Azenta, Inc. - Common Stock (AZTA) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares (BNS) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Boot Barn Holdings, Inc. Common Stock (BOOT) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Compass, Inc. Class A Common Stock (COMP) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Cytokinetics, Incorporated - Common Stock (CYTK) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Eaton Corporation, PLC Ordinary Shares (ETN) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Shake Shack, Inc. Class A Common Stock (SHAK) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "The Descartes Systems Group Inc. - Common Stock (DSGX) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "UFP Industries, Inc. - Common Stock (UFPI) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-12-01",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "LEONARDO SPA ORD (FINMF) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-27",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Novartis AG Common Stock (NVS) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "PBT Land and Minerals, Inc. Class A Common Stock (PBT) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Teledyne Technologies Incorporated Common Stock (TDY) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Utz Brands Inc Class A Common Stock (UTZ) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-23",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Accenture plc Class A Ordinary Shares (ACN) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Advanced Micro Devices, Inc. (AMD) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Alexandria Real Estate Equities, Inc. Common Stock (ARE) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Applovin Corporation - Class A Common Stock (APP) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Arista Networks, Inc. Common Stock (ANET) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Bloom Energy Corporation Class A Common Stock (BE) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "CF Industries Holdings, Inc. Common Stock (CF) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Cisco Systems, Inc. - Common Stock (CSCO) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Coherent Corp. (COHR) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Coinbase Global, Inc. - Class A Common Stock (COIN) [ST]",
+      "security": {
+        "ticker": "COIN",
+        "kind": "exchange"
+      },
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Comcast Corporation - Class A Common Stock (CMCSA) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "CrowdStrike Holdings, Inc. - Class A Common Stock (CRWD) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Dell Technologies Inc. Class C Common Stock (DELL) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Edison International Common Stock",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "FactSet Research Systems Inc. Common Stock (FDS) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Fidelity National Information Services, Inc. Common Stock (FIS) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Fox Corporation - Class A Common Stock (FOXA) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "General Mills, Inc. Common Stock (GIS) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Insulet Corporation - Common Stock (PODD) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "International Business Machines Corporation Common Stock (IBM) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "International Paper Company Common Stock (IP) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "KLA Corporation - Common Stock (KLAC) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Lumentum Holdings Inc. - Common Stock (LITE) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Marvell Technology, Inc. - Common Stock (MRVL) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Moderna, Inc. - Common Stock (MRNA) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Mosaic Company (MOS) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "News Corporation - Class B Common Stock (NWS) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Okta, Inc. - Class A Common Stock (OKTA) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Quanta Services, Inc. Common Stock (PWR) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Robinhood Markets, Inc. - Class A Common Stock (HOOD) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Skydance Corporation Class B Common Stock (SKYD) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Take-Two Interactive Software, Inc. - Common Stock (TTWO) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Tesla, Inc. - Common Stock (TSLA) [ST]",
+      "security": {
+        "ticker": "TSLA",
+        "kind": "treasury"
+      },
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Verizon Communications Inc. Common Stock (VZ) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Wells Fargo & Company Common Stock (WFC) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Western Digital Corporation - Common Stock (WDC) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Workday, Inc. - Class A Common Stock (WDAY) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "California Community Choice Financing Authority Rev Bonds [GS]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-18",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "CarMax Inc (KMX) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Deutsche Bank AG Common Stock (DB) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Revvity, Inc. Common Stock (RVTY) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "The Cooper Companies, Inc. (COO) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Veralto Corp Common Stock (VLTO) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-17",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Chugai Pharmaceutical Co Ltd Ordinary Shares (CHGCF) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-13",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Murata Manufacturing Ordinary Shares (MRAAF) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-13",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-13",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "WUXI APPTEC CO REG SHS H (WUXIF) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-13",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Adobe Inc. - Common Stock (ADBE) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Advanced Energy Industries, Inc. - Common Stock (AEIS) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Arista Networks, Inc. Common Stock (ANET) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "CECO Environmental Corp. - Common Stock (CECO) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 15001,
+        "hi": 50000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Enphase Energy, Inc. - Common Stock (ENPH) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Moog Inc. Class A Common Stock (MOG.A) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "National Health Investors, Inc. Common Stock (NHI) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "NeoGenomics, Inc. - Common Stock (NEO) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "The Descartes Systems Group Inc. - Common Stock (DSGX) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "YETI Holdings, Inc. Common Stock (YETI) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-12",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Bloom Energy Corporation Class A Common Stock (BE) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "California Community Choice Financing Authority Rev Bonds [GS]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 250001,
+        "hi": 500000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Costco Wholesale Corporation - Common Stock (COST) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Vertiv Holdings, LLC Class A Common Stock (VRT) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-09",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "note": "partial sale",
+      "provenance": "both"
+    },
+    {
+      "memberId": "C001123",
+      "assetRaw": "Alkami Technology, Inc. - Common Stock (ALKT) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-05",
+      "filedDate": "2026-12-15",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+      "late": false,
+      "provenance": "both"
+    },
     {
       "memberId": "C001123",
       "assetRaw": "San Ramon Valley CA Fire Protection District Cert of Participation [GS]",
@@ -64505,15 +66203,327 @@
     {
       "date": "2026-11-04",
       "value": 375000.5
+    },
+    {
+      "date": "2026-11-05",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-09",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-13",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-13",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-13",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-13",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-17",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-18",
+      "value": 375000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-23",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-23",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-23",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-23",
+      "value": 32500.5
+    },
+    {
+      "date": "2026-11-27",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 8000.5
     }
   ],
   "measured": {
-    "return": 61.7,
-    "excess": 11.1,
+    "return": 60,
+    "excess": 10.6,
     "method": "midpoint",
     "benchmark": "SPY",
-    "window": "disclosed buys 2019-01-18 to 2026-11-02, since-trade, midpoint-weighted",
+    "window": "disclosed buys 2019-01-18 to 2026-12-01, since-trade, midpoint-weighted",
     "asOf": "2026-12-16",
-    "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 165 unpriceable position(s) excluded (options or no resolvable price)."
+    "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 166 unpriceable position(s) excluded (options or no resolvable price)."
   }
 }
