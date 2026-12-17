@@ -42701,12 +42701,12 @@
     }
   ],
   "measured": {
-    "return": 13,
-    "excess": 2.7,
+    "return": 13.2,
+    "excess": 2.3,
     "method": "midpoint",
     "benchmark": "SPY",
     "window": "disclosed buys 2024-03-25 to 2026-08-28, since-trade, midpoint-weighted",
-    "asOf": "2026-12-16",
-    "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 538 unpriceable position(s) excluded (options or no resolvable price)."
+    "asOf": "2026-12-17",
+    "note": "Estimate: position sizes are disclosed-range midpoints, never exact amounts. 537 unpriceable position(s) excluded (options or no resolvable price)."
   }
 }
