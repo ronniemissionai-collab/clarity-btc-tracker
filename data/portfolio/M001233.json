@@ -1,0 +1,61 @@
+{
+  "member": {
+    "bioguideId": "M001233",
+    "name": "Mark B. Messmer",
+    "party": "R",
+    "chamber": "house",
+    "state": "IN",
+    "district": "IN-08",
+    "active": true
+  },
+  "positions": [
+    {
+      "memberId": "M001233",
+      "security": {
+        "ticker": "SVBT",
+        "kind": "other"
+      },
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "sold",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    }
+  ],
+  "trades": [
+    {
+      "memberId": "M001233",
+      "assetRaw": "SVB&T CORP (SVBT) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "self",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-16",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+      "late": false,
+      "provenance": "official"
+    }
+  ],
+  "series": [
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    }
+  ],
+  "measured": null
+}

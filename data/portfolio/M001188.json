@@ -12,6 +12,73 @@
     {
       "memberId": "M001188",
       "security": {
+        "ticker": "GOOGL",
+        "kind": "other"
+      },
+      "owner": "dependent",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "M001188",
+      "security": {
+        "ticker": "GOOGL",
+        "kind": "other"
+      },
+      "owner": "joint",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "holds",
+      "asOf": "2026-11-20",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+        }
+      ]
+    },
+    {
+      "memberId": "M001188",
+      "security": {
+        "ticker": "LHX",
+        "kind": "other"
+      },
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "status": "sold",
+      "asOf": "2026-11-16",
+      "extraction": "pdf-text",
+      "verification": "unverified",
+      "sources": [
+        {
+          "kind": "filing",
+          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+        }
+      ],
+      "note": "sale reported by PTR with no annual baseline in our coverage"
+    },
+    {
+      "memberId": "M001188",
+      "security": {
         "ticker": "QCGLIX",
         "kind": "other"
       },
@@ -143,6 +210,54 @@
     }
   ],
   "trades": [
+    {
+      "memberId": "M001188",
+      "assetRaw": "Alphabet Inc. - Class A Common Stock (GOOGL) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "dependent",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-16",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001188",
+      "assetRaw": "Alphabet Inc. - Class A Common Stock (GOOGL) [ST]",
+      "security": null,
+      "side": "buy",
+      "owner": "joint",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-20",
+      "filedDate": "2026-12-16",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "late": false,
+      "provenance": "official"
+    },
+    {
+      "memberId": "M001188",
+      "assetRaw": "L3Harris Technologies, Inc. Common Stock (LHX) [ST]",
+      "security": null,
+      "side": "sell",
+      "owner": "spouse",
+      "range": {
+        "lo": 1001,
+        "hi": 15000
+      },
+      "transactionDate": "2026-11-16",
+      "filedDate": "2026-12-16",
+      "docUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "late": false,
+      "provenance": "official"
+    },
     {
       "memberId": "M001188",
       "assetRaw": "TIAA-CREF International Equity Index Fund -Institutional Class (TCIEX)",
@@ -352,6 +467,18 @@
     },
     {
       "date": "2015-12-12",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-16",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
+      "value": 8000.5
+    },
+    {
+      "date": "2026-11-20",
       "value": 8000.5
     }
   ],
